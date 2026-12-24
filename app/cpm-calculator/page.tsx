@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Calculate CPM from ad spend and impressions. Use this simple CPM calculator for B2B awareness, demand generation, and paid campaign planning.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/cpm-calculator/",
+    canonical: "https://www.b2bseokit.com/cpm-calculator",
   },
   openGraph: {
     title: "CPM Calculator | Cost Per Thousand Impressions",
     description:
       "Calculate CPM from ad spend and impressions for B2B awareness, demand generation, and paid campaign planning.",
-    url: "https://www.b2bseokit.com/cpm-calculator/",
+    url: "https://www.b2bseokit.com/cpm-calculator",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -147,10 +147,10 @@ export default function CpmCalculatorPage() {
                   Calculate CPM
                 </a>
                 <a
-                  href="/roas-calculator/"
+                  href="/what-is-cpm"
                   className="w-full rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:w-auto"
                 >
-                  Calculate ROAS &rarr;
+                  What CPM tells you about ad costs &rarr;
                 </a>
               </div>
             </div>
@@ -188,15 +188,15 @@ export default function CpmCalculatorPage() {
           <RelatedToolsSection
             title="Connect CPM to campaign outcomes"
             links={[
-              { label: "Calculate ROAS", href: "/roas-calculator/" },
-              { label: "Calculate cost per lead", href: "/lead-cost-calculator/" },
+              { label: "Calculate ROAS", href: "/roas-calculator" },
+              { label: "Calculate cost per lead", href: "/lead-cost-calculator" },
               {
                 label: "Estimate the full B2B lead funnel",
-                href: "/b2b-lead-generation-calculator/",
+                href: "/b2b-lead-generation-calculator",
               },
               {
                 label: "Explore all lead generation calculators",
-                href: "/b2b-lead-generation-calculators/",
+                href: "/b2b-lead-generation-calculators",
               },
             ]}
           />

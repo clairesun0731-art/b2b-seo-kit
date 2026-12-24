@@ -91,7 +91,9 @@ export default function FieldNotes({ kind }: { kind: keyof typeof notes }) {
             <a href="/b2b-seo-services">Compare services →</a>
             {kind !== "cases" && <a href="/case-studies">Read case studies →</a>}
             {kind !== "manufacturing" && <a href="/seo-for-manufacturers">Explore manufacturing SEO →</a>}
-            <a href="/contact">Contact Claire →</a>
+            {kind === "cases" && <a href="/b2b-seo-audit-services">Request a manual page review →</a>}
+            {kind === "consultant" && <a href="/b2b-seo-strategy">Try the strategy planner →</a>}
+            {kind === "manufacturing" && <a href="/b2b-keyword-research-template">Map your product keywords →</a>}
           </div>
         </section>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({

@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Generate a practical B2B SEO template for SaaS, services, manufacturers, agencies, or ecommerce teams. Map pages, keywords, content, internal links, and lead paths.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/b2b-seo-template/",
+    canonical: "https://www.b2bseokit.com/b2b-seo-template",
   },
   openGraph: {
     title: "B2B SEO Template Generator - Build a Practical SEO Plan for Leads",
     description:
       "Generate a practical B2B SEO template for SaaS, services, manufacturers, agencies, or ecommerce teams. Map pages, keywords, content, internal links, and lead paths.",
-    url: "https://www.b2bseokit.com/b2b-seo-template/",
+    url: "https://www.b2bseokit.com/b2b-seo-template",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -211,13 +211,13 @@ export default function B2BSEOTemplatePage() {
           <RelatedToolsSection
             title="Continue your B2B SEO workflow"
             links={[
-              { label: "Run a B2B SEO audit", href: "/b2b-seo-audit/" },
-              { label: "Generate a full SEO strategy", href: "/b2b-seo-strategy/" },
+              { label: "Run a B2B SEO audit", href: "/b2b-seo-audit" },
+              { label: "Generate a full SEO strategy", href: "/b2b-seo-strategy" },
               {
                 label: "Build a keyword research map",
-                href: "/b2b-keyword-research-template/",
+                href: "/b2b-keyword-research-template",
               },
-              { label: "Create a content brief", href: "/b2b-seo-brief-generator/" },
+              { label: "Create a content brief", href: "/b2b-seo-brief-generator" },
             ]}
           />
 

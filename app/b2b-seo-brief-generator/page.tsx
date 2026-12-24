@@ -318,15 +318,13 @@ export default function B2BSEOBriefGeneratorPage() {
           </section>
 
           <RelatedToolsSection
-            eyebrow="Before Briefs"
-            title="Before creating content briefs"
+            eyebrow="Next steps"
+            title="Plan the page behind your brief"
             links={[
-              {
-                label: "Map keywords to page types",
-                href: "/b2b-keyword-research-template/",
-              },
-              { label: "Build your B2B SEO template", href: "/b2b-seo-template/" },
-              { label: "Generate your SEO strategy", href: "/b2b-seo-strategy/" },
+              { label: "Map keywords to page types", href: "/b2b-keyword-research-template" },
+              { label: "Build a reusable SEO template", href: "/b2b-seo-template" },
+              { label: "See an industrial product page example", href: "/seo-for-manufacturers" },
+              { label: "Review two B2B project examples", href: "/case-studies" },
             ]}
           />
 
@@ -389,3 +387,4 @@ export default function B2BSEOBriefGeneratorPage() {
     </>
   );
 }
+

@@ -231,8 +231,8 @@ export default function CalculatorArticlePage({
           </section>
 
           <RelatedToolsSection
-            eyebrow="Related Tools"
-            title="Keep planning with B2B SEO Kit"
+            eyebrow="Further reading"
+            title="Related guides and calculators"
             links={relatedTools}
           />
         </main>
@@ -242,3 +242,4 @@ export default function CalculatorArticlePage({
     </>
   );
 }
+

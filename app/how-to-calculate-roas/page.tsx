@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Learn how to calculate ROAS for B2B Google Ads, why ROAS can be misleading, and what to check before scaling spend.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/how-to-calculate-roas/",
+    canonical: "https://www.b2bseokit.com/how-to-calculate-roas",
   },
   openGraph: {
     title: "How to Calculate ROAS for B2B Google Ads",
     description:
       "Learn how to calculate ROAS for B2B Google Ads, why ROAS can be misleading, and what to check before scaling spend.",
-    url: "https://www.b2bseokit.com/how-to-calculate-roas/",
+    url: "https://www.b2bseokit.com/how-to-calculate-roas",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "article",
@@ -76,11 +76,11 @@ export default function HowToCalculateRoasPage() {
         title: "Want to check your paid campaign numbers?",
         body: (
           <p>
-            Use the free <a className="text-blue-700 hover:underline" href="/roas-calculator/">ROAS Calculator</a>{" "}
+            Use the free ROAS Calculator{" "}
             and compare the result with CPL and lead quality before scaling spend.
           </p>
         ),
-        href: "/roas-calculator/",
+        href: "/roas-calculator",
         label: "Calculate ROAS",
       }}
       bottomCta={{
@@ -91,26 +91,20 @@ export default function HowToCalculateRoasPage() {
             customers, and revenue before increasing budget.
           </p>
         ),
-        href: "/b2b-lead-generation-calculator/",
+        href: "/b2b-lead-generation-calculator",
         label: "Estimate leads, customers, and revenue",
       }}
       relatedCalculator={{
         title: "Lead Cost Calculator",
-        href: "/lead-cost-calculator/",
+        href: "/lead-cost-calculator",
         description:
           "Calculate CPL and cost per qualified lead so ROAS is reviewed alongside lead quality, not just attributed revenue.",
       }}
       relatedTools={[
-        { label: "ROAS Calculator", href: "/roas-calculator/" },
-        { label: "Calculate cost per lead", href: "/lead-cost-calculator/" },
-        {
-          label: "Estimate leads, customers, and revenue",
-          href: "/b2b-lead-generation-calculator/",
-        },
-        {
-          label: "B2B lead generation calculators",
-          href: "/b2b-lead-generation-calculators/",
-        },
+        { label: "What CPM tells you about ad costs", href: "/what-is-cpm" },
+        { label: "How to calculate cost per lead", href: "/how-to-calculate-cost-per-lead" },
+        { label: "All B2B marketing guides", href: "/blog" },
+        { label: "Compare lead generation calculators", href: "/b2b-lead-generation-calculators" },
       ]}
       faqs={faqs}
     >
@@ -214,9 +208,9 @@ export default function HowToCalculateRoasPage() {
           opportunities, customers, revenue, and time to close.
         </p>
         <p>
-          Use the <a className="text-blue-700 hover:underline" href="/b2b-lead-generation-calculator/">B2B Lead Generation Calculator</a>{" "}
+          Use the <a className="text-blue-700 hover:underline" href="/b2b-lead-generation-calculator">B2B Lead Generation Calculator</a>{" "}
           to estimate how traffic and leads may turn into customers and revenue. Then use the{" "}
-          <a className="text-blue-700 hover:underline" href="/roas-calculator/">ROAS Calculator</a>{" "}
+          <a className="text-blue-700 hover:underline" href="/roas-calculator">ROAS Calculator</a>{" "}
           to review paid efficiency.
         </p>
       </ArticleSection>

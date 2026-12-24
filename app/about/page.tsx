@@ -163,10 +163,10 @@ export default function AboutPage() {
                         Connect with Claire on LinkedIn
                       </a>
                       <a
-                        href="mailto:clairesun0731@gmail.com"
+                        href="/b2b-seo-consultant"
                         className="text-slate-600 transition-colors hover:text-slate-900"
                       >
-                        Email
+                        How I work with B2B teams
                       </a>
                     </div>
                   </div>

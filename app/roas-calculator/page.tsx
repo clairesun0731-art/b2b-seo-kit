@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Calculate return on ad spend from revenue and advertising cost. Use this simple ROAS calculator for B2B paid campaigns and lead generation planning.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/roas-calculator/",
+    canonical: "https://www.b2bseokit.com/roas-calculator",
   },
   openGraph: {
     title: "ROAS Calculator | Return on Ad Spend Calculator",
     description:
       "Calculate return on ad spend from revenue and advertising cost for B2B paid campaigns and lead generation planning.",
-    url: "https://www.b2bseokit.com/roas-calculator/",
+    url: "https://www.b2bseokit.com/roas-calculator",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -147,10 +147,10 @@ export default function RoasCalculatorPage() {
                   Calculate ROAS
                 </a>
                 <a
-                  href="/lead-cost-calculator/"
+                  href="/how-to-calculate-roas"
                   className="w-full rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:w-auto"
                 >
-                  Calculate lead cost &rarr;
+                  How to calculate ROAS &rarr;
                 </a>
               </div>
             </div>
@@ -188,16 +188,16 @@ export default function RoasCalculatorPage() {
           <RelatedToolsSection
             title="Connect ROAS to lead generation"
             links={[
-              { label: "Calculate cost per lead", href: "/lead-cost-calculator/" },
+              { label: "Calculate cost per lead", href: "/lead-cost-calculator" },
               {
                 label: "Estimate the full B2B lead funnel",
-                href: "/b2b-lead-generation-calculator/",
+                href: "/b2b-lead-generation-calculator",
               },
               {
                 label: "Explore all lead generation calculators",
-                href: "/b2b-lead-generation-calculators/",
+                href: "/b2b-lead-generation-calculators",
               },
-              { label: "Audit your lead paths", href: "/b2b-seo-audit/" },
+              { label: "Audit your lead paths", href: "/b2b-seo-audit" },
             ]}
           />
 

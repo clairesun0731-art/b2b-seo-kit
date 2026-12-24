@@ -228,35 +228,35 @@ const hubToolCopy: Partial<
     }
   >
 > = {
-  "/b2b-seo-audit/": {
+  "/b2b-seo-audit": {
     label: "Audit",
     name: "B2B SEO Audit Generator",
     description:
       "Find what to fix first across technical basics, product and solution pages, internal links, AI search readiness, and lead paths.",
     cta: "Run the audit first",
   },
-  "/b2b-seo-strategy/": {
+  "/b2b-seo-strategy": {
     label: "Strategy",
     name: "B2B SEO Strategy Workflow Generator",
     description:
       "Turn keyword research into page priorities, content workflows, internal links, commercial page fixes, and conversion paths.",
     cta: "Build the strategy workflow",
   },
-  "/b2b-seo-brief-generator/": {
+  "/b2b-seo-brief-generator": {
     label: "Brief",
     name: "B2B SEO Brief Generator",
     description:
       "Create a B2B content brief with search intent, buyer stage, outline, proof points, CTA guidance, and internal link suggestions.",
     cta: "Create a content brief",
   },
-  "/b2b-seo-template/": {
+  "/b2b-seo-template": {
     label: "Template",
     name: "B2B SEO Template",
     description:
       "Generate a practical planning template for page types, keywords, content tasks, internal links, and lead conversion paths.",
     cta: "Generate the SEO template",
   },
-  "/b2b-keyword-research-template/": {
+  "/b2b-keyword-research-template": {
     label: "Keywords",
     name: "B2B Keyword Research Template",
     description:
@@ -290,7 +290,7 @@ const leanTeamQuestions = [
 
 const faqs = faqSchema.mainEntity;
 const hubTools = seoTools
-  .filter((tool) => tool.href !== "/b2b-seo-kit/")
+  .filter((tool) => tool.href !== "/b2b-seo-kit")
   .map((tool) => {
     const copy = hubToolCopy[tool.href];
 

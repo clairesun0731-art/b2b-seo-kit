@@ -805,19 +805,13 @@ export default function B2BSEOAuditPage() {
           </section>
 
           <RelatedToolsSection
-            eyebrow="Next Steps"
-            title="Next steps after your audit"
+            eyebrow="Next steps"
+            title="Prioritize fixes after your audit"
             links={[
-              {
-                label: "B2B SEO Strategy Workflow Generator",
-                href: "/b2b-seo-strategy",
-              },
-              { label: "Explore free B2B SEO tools", href: "/b2b-seo-kit" },
-              { label: "Create a reusable B2B SEO template", href: "/b2b-seo-template" },
-              {
-                label: "Map keywords with a B2B keyword research template",
-                href: "/b2b-keyword-research-template",
-              },
+              { label: "Create a reusable SEO template", href: "/b2b-seo-template" },
+              { label: "Map keywords to pages", href: "/b2b-keyword-research-template" },
+              { label: "Check how much each qualified lead costs", href: "/how-to-calculate-cost-per-lead" },
+              { label: "See examples of B2B website improvements", href: "/case-studies" },
             ]}
           />
 

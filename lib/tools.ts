@@ -10,7 +10,7 @@ export const seoTools = [
   {
     title: "B2B SEO Kit",
     shortTitle: "SEO Kit",
-    href: "/b2b-seo-kit/",
+    href: "/b2b-seo-kit",
     description:
       "Explore the full B2B SEO toolkit for audits, strategy, briefs, templates, and lead-focused workflows.",
     hubDescription:
@@ -20,7 +20,7 @@ export const seoTools = [
   {
     title: "B2B SEO Audit Generator",
     shortTitle: "SEO Audit",
-    href: "/b2b-seo-audit/",
+    href: "/b2b-seo-audit",
     description:
       "Find what to fix first across technical SEO, commercial pages, internal links, and lead paths.",
     hubDescription:
@@ -30,7 +30,7 @@ export const seoTools = [
   {
     title: "B2B SEO Strategy Workflow Generator",
     shortTitle: "SEO Strategy",
-    href: "/b2b-seo-strategy/",
+    href: "/b2b-seo-strategy",
     description:
       "Build a practical B2B SEO workflow for pages, content, links, and conversions.",
     hubDescription:
@@ -40,7 +40,7 @@ export const seoTools = [
   {
     title: "B2B SEO Brief Generator",
     shortTitle: "SEO Brief",
-    href: "/b2b-seo-brief-generator/",
+    href: "/b2b-seo-brief-generator",
     description:
       "Create a B2B-focused content brief with search intent, outline, CTA, and internal links.",
     hubDescription:
@@ -50,7 +50,7 @@ export const seoTools = [
   {
     title: "B2B SEO Template Generator",
     shortTitle: "SEO Template",
-    href: "/b2b-seo-template/",
+    href: "/b2b-seo-template",
     description:
       "Build a reusable SEO planning template for B2B pages, keywords, content, and lead paths.",
     hubDescription:
@@ -60,7 +60,7 @@ export const seoTools = [
   {
     title: "B2B Keyword Research Template",
     shortTitle: "Keyword Research",
-    href: "/b2b-keyword-research-template/",
+    href: "/b2b-keyword-research-template",
     description:
       "Map B2B keywords to buyer intent, page types, commercial value, and conversion paths.",
     hubDescription:
@@ -73,7 +73,7 @@ export const leadGenerationCalculators = [
   {
     title: "B2B Lead Generation Calculators",
     shortTitle: "Calculators",
-    href: "/b2b-lead-generation-calculators/",
+    href: "/b2b-lead-generation-calculators",
     description:
       "Use simple calculators for lead cost, ROAS, CPM, and B2B website lead generation planning.",
     hubDescription:
@@ -83,7 +83,7 @@ export const leadGenerationCalculators = [
   {
     title: "Lead Cost Calculator",
     shortTitle: "Lead Cost",
-    href: "/lead-cost-calculator/",
+    href: "/lead-cost-calculator",
     description:
       "Calculate cost per lead and cost per qualified lead for B2B campaigns and channels.",
     hubDescription:
@@ -93,7 +93,7 @@ export const leadGenerationCalculators = [
   {
     title: "B2B Lead Generation Calculator",
     shortTitle: "Lead Generation",
-    href: "/b2b-lead-generation-calculator/",
+    href: "/b2b-lead-generation-calculator",
     description:
       "Estimate B2B leads, customers, revenue, cost per lead, and cost per customer.",
     hubDescription:
@@ -103,7 +103,7 @@ export const leadGenerationCalculators = [
   {
     title: "ROAS Calculator",
     shortTitle: "ROAS",
-    href: "/roas-calculator/",
+    href: "/roas-calculator",
     description:
       "Calculate return on ad spend and understand paid campaign efficiency for B2B lead generation.",
     hubDescription:
@@ -113,7 +113,7 @@ export const leadGenerationCalculators = [
   {
     title: "CPM Calculator",
     shortTitle: "CPM",
-    href: "/cpm-calculator/",
+    href: "/cpm-calculator",
     description:
       "Calculate cost per thousand impressions for paid awareness and demand generation campaigns.",
     hubDescription:

@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Learn how to estimate B2B leads, customers, revenue, cost per lead, and cost per customer from website traffic.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/estimate-leads-from-website-traffic/",
+    canonical: "https://www.b2bseokit.com/estimate-leads-from-website-traffic",
   },
   openGraph: {
     title: "How to Estimate Leads from Website Traffic",
     description:
       "Learn how to estimate B2B leads, customers, revenue, cost per lead, and cost per customer from website traffic.",
-    url: "https://www.b2bseokit.com/estimate-leads-from-website-traffic/",
+    url: "https://www.b2bseokit.com/estimate-leads-from-website-traffic",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "article",
@@ -77,11 +77,11 @@ export default function EstimateLeadsFromTrafficPage() {
         body: (
           <p>
             Use the free{" "}
-            <a className="text-blue-700 hover:underline" href="/b2b-lead-generation-calculator/">B2B Lead Generation Calculator</a>{" "}
+            B2B Lead Generation Calculator{" "}
             to estimate leads, customers, revenue, cost per lead, and cost per customer.
           </p>
         ),
-        href: "/b2b-lead-generation-calculator/",
+        href: "/b2b-lead-generation-calculator",
         label: "Estimate your lead funnel",
       }}
       bottomCta={{
@@ -92,20 +92,20 @@ export default function EstimateLeadsFromTrafficPage() {
             fixes, internal links, CTAs, and conversion tracking.
           </p>
         ),
-        href: "/b2b-seo-strategy/",
+        href: "/b2b-seo-strategy",
         label: "Plan a B2B SEO strategy",
       }}
       relatedCalculator={{
         title: "Lead Cost Calculator",
-        href: "/lead-cost-calculator/",
+        href: "/lead-cost-calculator",
         description:
           "Calculate CPL and cost per qualified lead so you can compare traffic growth with lead quality and acquisition cost.",
       }}
       relatedTools={[
-        { label: "B2B Lead Generation Calculator", href: "/b2b-lead-generation-calculator/" },
-        { label: "Calculate cost per lead", href: "/lead-cost-calculator/" },
-        { label: "Plan a B2B SEO strategy", href: "/b2b-seo-strategy/" },
-        { label: "Audit B2B SEO gaps", href: "/b2b-seo-audit/" },
+        { label: "How to calculate cost per lead", href: "/how-to-calculate-cost-per-lead" },
+        { label: "What CPM tells you about ad costs", href: "/what-is-cpm" },
+        { label: "All B2B marketing guides", href: "/blog" },
+        { label: "Compare lead generation calculators", href: "/b2b-lead-generation-calculators" },
       ]}
       faqs={faqs}
     >
@@ -207,10 +207,10 @@ export default function EstimateLeadsFromTrafficPage() {
           ]}
         />
         <p>
-          If the issue looks structural, use the{" "}
-          <a className="text-blue-700 hover:underline" href="/b2b-seo-strategy/">B2B SEO Strategy Workflow Generator</a>{" "}
-          or the <a className="text-blue-700 hover:underline" href="/b2b-seo-audit/">B2B SEO Audit Generator</a>{" "}
-          to review page-level gaps.
+          If your forecast looks healthy but quote requests are scarce, run the{" "}
+          <a className="text-blue-700 hover:underline" href="/b2b-seo-audit">free SEO audit</a>{" "}
+          first. For a review of specific landing pages, see what’s included in a{" "}
+          <a className="text-blue-700 hover:underline" href="/b2b-seo-audit-services">manual B2B SEO audit</a>.
         </p>
       </ArticleSection>
     </CalculatorArticlePage>

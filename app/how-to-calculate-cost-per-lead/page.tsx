@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Learn how to calculate cost per lead and cost per qualified lead for B2B campaigns, with formulas, examples, and a practical checklist.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/how-to-calculate-cost-per-lead/",
+    canonical: "https://www.b2bseokit.com/how-to-calculate-cost-per-lead",
   },
   openGraph: {
     title: "How to Calculate Cost per Lead for B2B",
     description:
       "Learn how to calculate cost per lead and cost per qualified lead for B2B campaigns, with formulas, examples, and a practical checklist.",
-    url: "https://www.b2bseokit.com/how-to-calculate-cost-per-lead/",
+    url: "https://www.b2bseokit.com/how-to-calculate-cost-per-lead",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "article",
@@ -76,11 +76,11 @@ export default function CostPerLeadArticlePage() {
         title: "Want to check your own numbers?",
         body: (
           <p>
-            Use the free <a className="text-blue-700 hover:underline" href="/lead-cost-calculator/">Lead Cost Calculator</a>{" "}
+            Use the free Lead Cost Calculator{" "}
             to calculate CPL and cost per qualified lead before scaling your next campaign.
           </p>
         ),
-        href: "/lead-cost-calculator/",
+        href: "/lead-cost-calculator",
         label: "Calculate lead cost",
       }}
       bottomCta={{
@@ -91,26 +91,20 @@ export default function CostPerLeadArticlePage() {
             team does not optimize for cheap but poor-fit leads.
           </p>
         ),
-        href: "/lead-cost-calculator/",
-        label: "Use the Lead Cost Calculator",
+        href: "/case-studies",
+        label: "See how B2B teams track inquiries",
       }}
       relatedCalculator={{
         title: "B2B Lead Generation Calculator",
-        href: "/b2b-lead-generation-calculator/",
+        href: "/b2b-lead-generation-calculator",
         description:
           "Estimate how website traffic turns into leads, customers, revenue, cost per lead, and cost per customer.",
       }}
       relatedTools={[
-        { label: "Lead Cost Calculator", href: "/lead-cost-calculator/" },
-        {
-          label: "Estimate leads, customers, and revenue",
-          href: "/b2b-lead-generation-calculator/",
-        },
-        {
-          label: "B2B lead generation calculators",
-          href: "/b2b-lead-generation-calculators/",
-        },
-        { label: "Run a B2B SEO audit", href: "/b2b-seo-audit/" },
+        { label: "Estimate leads from website traffic", href: "/estimate-leads-from-website-traffic" },
+        { label: "How to calculate ROAS", href: "/how-to-calculate-roas" },
+        { label: "All B2B marketing guides", href: "/blog" },
+        { label: "Compare lead generation calculators", href: "/b2b-lead-generation-calculators" },
       ]}
       faqs={faqs}
     >
@@ -231,9 +225,9 @@ export default function CostPerLeadArticlePage() {
           impact stays weak.
         </p>
         <p>
-          Use the <a className="text-blue-700 hover:underline" href="/lead-cost-calculator/">Lead Cost Calculator</a>{" "}
+          Use the <a className="text-blue-700 hover:underline" href="/lead-cost-calculator">Lead Cost Calculator</a>{" "}
           to calculate CPL and qualified lead cost, then use the{" "}
-          <a className="text-blue-700 hover:underline" href="/b2b-lead-generation-calculator/">B2B Lead Generation Calculator</a>{" "}
+          <a className="text-blue-700 hover:underline" href="/b2b-lead-generation-calculator">B2B Lead Generation Calculator</a>{" "}
           to estimate how traffic turns into leads, customers, and revenue.
         </p>
       </ArticleSection>

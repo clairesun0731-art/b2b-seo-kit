@@ -25,7 +25,7 @@ export function Founder() {
         <p className={label}>Independent B2B SEO consultant</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">Hi, I’m Claire Sun.</h2>
         <p className="my-4 max-w-2xl leading-7 text-slate-600">I built these tools around questions I’ve worked through with GPS, energy storage and export businesses. When a product page gets visits but few quote requests, I start by checking what buyers need to verify before they shortlist a supplier.</p>
-        <div className="flex flex-wrap gap-5"><a href={services} className={link}>How I can help →</a><a href="/about" className={link}>More about me →</a><a href="/case-studies" className={link}>See my work →</a></div>
+        <div className="flex flex-wrap gap-5"><a href="/b2b-seo-consultant" className={link}>How I work with B2B teams →</a><a href="/about" className={link}>More about me →</a><a href="/case-studies" className={link}>See my work →</a></div>
       </div>
     </section>
   );
@@ -121,7 +121,7 @@ export function ConsultingPage({ page }: { page: keyof typeof pages }) {
           <h2 className="mb-3 text-2xl font-bold">Frequently asked questions</h2>
           {p.faq.map(([q,a]) => <div className="border-b border-slate-200 py-5" key={q}><h3 className="font-semibold">{q}</h3><p className="mt-2 leading-7 text-slate-600">{a}</p></div>)}
           <div className="mt-8 flex flex-wrap items-center gap-5">
-            <a className={link} href={inquiry ? services : contact}>{inquiry ? "Compare SEO services" : "Contact Claire"} →</a>
+            <a className={link} href={inquiry ? services : "/contact#inquiry"}>{inquiry ? "Compare SEO services" : "Request a proposal"} →</a>
             <a className={link} href={manual ? "/b2b-seo-audit" : "/about"}>{manual ? "Try the free audit first" : "About Claire"} →</a>
           </div>
         </section>
