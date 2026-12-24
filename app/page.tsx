@@ -7,7 +7,7 @@ import SiteHeader from "@/components/SiteHeader";
 export const metadata: Metadata = {
   title: "Free B2B SEO Tools & Consulting | B2B SEO Kit",
   description:
-    "Use practical B2B SEO tools to find what to fix first, build a B2B SEO strategy, map keywords to pages, create briefs, and turn search visibility into qualified leads.",
+    "Use free B2B SEO tools to audit your site, map keywords and plan content. Work with Claire Sun to turn organic visits into qualified inquiries.",
   alternates: {
     canonical: "https://www.b2bseokit.com/",
   },
@@ -175,6 +175,24 @@ export default function Home() {
       <div className="min-h-screen bg-[#F8FAFC] font-sans text-slate-900">
         <SiteHeader />
 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.b2bseokit.com/#organization",
+            name: "B2B SEO Kit",
+            url: "https://www.b2bseokit.com/",
+            logo: "https://www.b2bseokit.com/logo-square.webp",
+            description: "Free SEO tools and independent consulting for B2B marketing teams.",
+            founder: {
+              "@type": "Person",
+              name: "Claire Sun",
+              url: "https://www.b2bseokit.com/about",
+              sameAs: ["https://www.linkedin.com/in/claire-sun-509903186/"],
+            },
+          }) }}
+        />
         <main>
           <section className="relative overflow-hidden px-4 pb-14 pt-16 sm:px-6 sm:pb-20 sm:pt-20">
             <div

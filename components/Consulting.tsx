@@ -1,3 +1,4 @@
+import InquiryEmail from "./InquiryEmail";
 import { Offer } from "./Offer";
 export { Offer };
 import ProjectInquiry from "./ProjectInquiry";
@@ -8,10 +9,6 @@ import SiteFooter from "./SiteFooter";
 const services = "/b2b-seo-services";
 const audit = "/b2b-seo-audit-services";
 const contact = "/contact";
-const email = "hello@b2bseokit.com";
-const mail = "mailto:" + email + "?subject=B2B%20SEO%20project&body=" + encodeURIComponent(
-  "Hi Claire,\n\nWebsite or page URL: \nTarget buyer and country: \nWhat we sell: \nWhat we want to improve: \nTimeline (optional): "
-);
 const button = "inline-block rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700";
 const link = "font-semibold text-blue-700 hover:underline";
 const label = "text-xs font-semibold uppercase tracking-widest text-blue-700";
@@ -93,7 +90,7 @@ export function ConsultingPage({ page }: { page: keyof typeof pages }) {
             <h1 className="my-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">{p.title}</h1>
             <p className="mb-7 text-lg leading-8 text-slate-600">{p.intro}</p>
             <a className={button} href={inquiry ? "#inquiry" : contact}>{inquiry ? "Start your inquiry" : manual ? "Request an audit quote" : "Discuss your project"} →</a>
-            <p className="mt-3 text-sm text-slate-600">{inquiry ? <>Or email <a href={mail} className={link}>{email}</a> directly.</> : "Start by email. No introductory call required."}</p>
+            <p className="mt-3 text-sm text-slate-600">{inquiry ? <>Or email <InquiryEmail /> directly.</> : "Start by email. No introductory call required."}</p>
           </div>
           <aside className="rounded-3xl border border-blue-100 bg-blue-50 p-7">
             <p className={label}>{inquiry ? "Sample inquiry" : "Example recommendation"}</p>

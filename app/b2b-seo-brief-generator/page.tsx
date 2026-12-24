@@ -8,7 +8,7 @@ import ContentBriefGenerator from "./ContentBriefGenerator";
 export const metadata: Metadata = {
   title: "B2B SEO Brief Generator | Free Content Brief Tool",
   description:
-    "Use this free B2B SEO content brief generator to create practical briefs for blog posts, service pages, product pages, comparison pages, use case pages, and landing pages.",
+    "Create a free B2B SEO content brief for a product, service or blog page. Plan buyer questions, headings, internal links and calls to action.",
   alternates: {
     canonical: "https://www.b2bseokit.com/b2b-seo-brief-generator",
   },

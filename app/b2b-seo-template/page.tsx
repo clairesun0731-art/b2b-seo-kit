@@ -8,14 +8,14 @@ import B2BSEOTemplateGenerator from "./B2BSEOTemplateGenerator";
 export const metadata: Metadata = {
   title: "B2B SEO Template Generator - Build a Practical SEO Plan for Leads",
   description:
-    "Generate a practical B2B SEO template for SaaS, services, manufacturers, agencies, or ecommerce teams. Map pages, keywords, content, internal links, and lead paths.",
+    "Build a free B2B SEO template to map keywords to pages, plan internal links and track how visitors become qualified leads.",
   alternates: {
     canonical: "https://www.b2bseokit.com/b2b-seo-template",
   },
   openGraph: {
     title: "B2B SEO Template Generator - Build a Practical SEO Plan for Leads",
     description:
-      "Generate a practical B2B SEO template for SaaS, services, manufacturers, agencies, or ecommerce teams. Map pages, keywords, content, internal links, and lead paths.",
+      "Build a free B2B SEO template to map keywords to pages, plan internal links and track how visitors become qualified leads.",
     url: "https://www.b2bseokit.com/b2b-seo-template",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
