@@ -191,6 +191,11 @@ export default function B2BSEOTemplatePage() {
           </section>
 
           <B2BSEOTemplateGenerator />
+          <section className="mx-auto max-w-4xl px-5 py-10">
+            <h2 className="text-2xl font-bold tracking-tight text-slate-900">Example SEO template for a supplier page</h2>
+            <p className="my-4 leading-7 text-slate-600">For “custom enclosure supplier”, assign the category page as the primary URL. List materials, drawings and tolerances as evidence to collect from engineering. Add an internal link from the material comparison guide. Set the conversion goal to a quote request with a drawing or dimensions, and assign sales to review fit.</p>
+            <a href="/seo-for-manufacturers" className="font-semibold text-blue-700 hover:underline">See the full manufacturing example →</a>
+          </section>
 
           <section className="border-y border-slate-200 bg-white px-4 py-16 sm:px-6">
             <div className="mx-auto max-w-3xl space-y-10">

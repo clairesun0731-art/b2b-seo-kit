@@ -6,6 +6,9 @@ const kitLinks = [
   { label: "About", href: "/about/" },
   { label: "SEO Services", href: "/b2b-seo-services" },
   { label: "Manual SEO Audit", href: "/b2b-seo-audit-services" },
+  { label: "SEO Consultant", href: "/b2b-seo-consultant" },
+  { label: "Manufacturing SEO", href: "/seo-for-manufacturers" },
+  { label: "Case Studies", href: "/case-studies" },
   { label: "Contact Claire", href: "/contact" },
   { label: "Privacy Policy", href: "/privacy/" },
 ] as const;

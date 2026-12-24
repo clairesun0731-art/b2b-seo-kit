@@ -223,8 +223,7 @@ export default function CostPerLeadArticlePage() {
 
       <ArticleSection title="How CPL connects to B2B SEO and lead generation">
         <p>
-          CPL should not be treated as a paid media metric only. Organic search can also produce
-          leads, qualified leads, and pipeline.
+          For example, $3,000 in quarterly SEO costs and 30 organic inquiries give you a $100 CPL. If sales accepts six, the cost per qualified lead is $500. Use the same time window and qualification rules for paid search. See how a <a className="text-blue-700 underline" href="/b2b-seo-consultant">B2B SEO consultant</a> can review the pages behind those inquiries.
         </p>
         <p>
           If SEO content brings in traffic but does not connect to commercial pages, internal links,

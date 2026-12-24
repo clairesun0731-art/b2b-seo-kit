@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Privacy Policy | B2B SEO Kit",
     description:
-      "B2B SEO Kit uses analytics cookies only if accepted and may use Tally for checklist signup forms.",
+      "B2B SEO Kit uses analytics cookies only if accepted and may use Tally for checklist signups and project inquiries.",
     url: "https://www.b2bseokit.com/privacy",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
@@ -42,7 +42,7 @@ const faqs = [
   {
     question: "Do signup forms collect contact information?",
     answer:
-      "B2B SEO Kit may use Tally for checklist signup forms. Users can avoid submitting forms if they do not want to share contact information.",
+      "B2B SEO Kit may use Tally for checklist signups and project inquiries. Users can avoid submitting forms if they do not want to share contact information.",
   },
 ];
 
@@ -115,10 +115,10 @@ export default function PrivacyPage() {
                 </section>
 
                 <section>
-                  <h2 className="mb-2 text-xl font-semibold text-slate-900">Signup Forms</h2>
+                  <h2 className="mb-2 text-xl font-semibold text-slate-900">Signup and Project Inquiry Forms</h2>
                   <p>
-                    B2B SEO Kit may use Tally for checklist signup forms. If you submit a form,
-                    Tally may process the contact information you provide. You can avoid submitting
+                    B2B SEO Kit may use Tally for checklist signups and project inquiries. If you submit a form,
+                    Tally processes your email, website URL and project description for inquiries. Claire uses those details to respond. With analytics consent, the website records a submission event without including your answers in that event. You can avoid submitting
                     forms if you do not want to share contact information.
                   </p>
                 </section>

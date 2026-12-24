@@ -1,5 +1,6 @@
 import { Offer } from "./Offer";
 export { Offer };
+import ProjectInquiry from "./ProjectInquiry";
 import Image from "next/image";
 import SiteHeader from "./SiteHeader";
 import SiteFooter from "./SiteFooter";
@@ -24,7 +25,7 @@ export function Founder() {
         <p className={label}>Independent B2B SEO consultant</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">Hi, I’m Claire Sun.</h2>
         <p className="my-4 max-w-2xl leading-7 text-slate-600">I built these tools around questions I’ve worked through with GPS, energy storage and export businesses. When a product page gets visits but few quote requests, I start by checking what buyers need to verify before they shortlist a supplier.</p>
-        <div className="flex flex-wrap gap-5"><a href={services} className={link}>How I can help →</a><a href="/about" className={link}>More about me →</a></div>
+        <div className="flex flex-wrap gap-5"><a href={services} className={link}>How I can help →</a><a href="/about" className={link}>More about me →</a><a href="/case-studies" className={link}>See my work →</a></div>
       </div>
     </section>
   );
@@ -63,7 +64,7 @@ const pages = {
   },
   contact: {
     title: "Discuss your B2B SEO project",
-    intro: "Email me a page you want to improve and the kind of buyer you want to reach. I’ll reply with questions, a suggested scope and a fee if the project is a fit.",
+    intro: "Send me a page you want to improve and the kind of buyer you want to reach. I’ll reply with questions, a suggested scope and a fee if the project is a fit.",
     heading: "What to include",
     items: [
       ["Website", "A link to one product, service or category page is enough to start."],
@@ -91,14 +92,21 @@ export function ConsultingPage({ page }: { page: keyof typeof pages }) {
             <p className={label}>Claire Sun · Independent SEO consultant</p>
             <h1 className="my-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">{p.title}</h1>
             <p className="mb-7 text-lg leading-8 text-slate-600">{p.intro}</p>
-            <a className={button} href={inquiry ? mail : contact}>{inquiry ? "Open an email draft" : manual ? "Request an audit quote" : "Discuss your project"} →</a>
-            <p className="mt-3 text-sm text-slate-600">{inquiry ? <>Or email <a href={"mailto:" + email} className={link}>{email}</a> directly.</> : "Start by email. No introductory call required."}</p>
+            <a className={button} href={inquiry ? "#inquiry" : contact}>{inquiry ? "Start your inquiry" : manual ? "Request an audit quote" : "Discuss your project"} →</a>
+            <p className="mt-3 text-sm text-slate-600">{inquiry ? <>Or email <a href={mail} className={link}>{email}</a> directly.</> : "Start by email. No introductory call required."}</p>
           </div>
           <aside className="rounded-3xl border border-blue-100 bg-blue-50 p-7">
             <p className={label}>{inquiry ? "Sample inquiry" : "Example recommendation"}</p>
             <p className="mt-4 leading-7 text-slate-700">{p.example}</p>
           </aside>
         </section>
+        {inquiry ? <ProjectInquiry /> : (
+          <div className="mt-8 flex flex-wrap gap-5 font-semibold text-blue-700">
+            <a href="/b2b-seo-consultant">Work with Claire →</a>
+            <a href="/seo-for-manufacturers">SEO for manufacturers →</a>
+            <a href="/case-studies">Read case studies →</a>
+          </div>
+        )}
         <section className="py-14">
           <h2 className="mb-6 text-2xl font-bold">{p.heading}</h2>
           <div className="grid gap-4 md:grid-cols-3">{p.items.map(([title, copy], i) =>

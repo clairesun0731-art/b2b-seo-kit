@@ -437,6 +437,11 @@ export default function B2BSEOAuditPage() {
           </section>
 
           <AuditGenerator />
+          <section className="mx-auto max-w-4xl px-5 py-10">
+            <h2 className="text-2xl font-bold tracking-tight text-slate-900">How to audit a page that gets clicks but no quotes</h2>
+            <p className="my-4 leading-7 text-slate-600">Filter Search Console by the landing page. Separate searches for specifications from searches for a supplier. For a specification query, check whether the buyer can find the exact model and its data sheet. For a supplier query, check order requirements, delivery regions and the quote form on mobile. If buyers start the form but never finish, test the required fields before rewriting the page.</p>
+            <a href="/b2b-seo-audit-services" className="font-semibold text-blue-700 hover:underline">See what a manual review includes →</a>
+          </section>
 
           <section className="px-4 sm:px-6 pb-8">
             <div className="max-w-4xl mx-auto rounded-3xl border border-blue-100 bg-blue-50 p-6 text-center shadow-sm sm:p-8">

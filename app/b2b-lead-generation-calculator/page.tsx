@@ -184,6 +184,10 @@ export default function B2BLeadGenerationCalculatorPage() {
           </section>
 
           <B2BLeadGenerationCalculator />
+          <section className="mx-auto max-w-4xl px-5 py-8">
+            <h2 className="text-2xl font-bold">Check the sales assumption behind your forecast</h2>
+            <p className="mt-3 leading-7 text-slate-600">At 2,000 visits and a 2% inquiry rate, expect 40 inquiries. If sales accepts one in four, that leaves 10 qualified leads. At a 20% close rate, that’s two customers. Run this separately for guides and product pages before deciding where to spend your next content budget.</p>
+          </section>
           <Offer kind="leads" />
 
           <section className="border-y border-slate-200 bg-white px-4 py-16 sm:px-6">

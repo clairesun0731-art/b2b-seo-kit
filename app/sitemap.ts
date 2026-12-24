@@ -4,6 +4,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.b2bseokit.com";
 
   const routes = [
+    { path: "/case-studies", priority: 0.75 },
+    { path: "/seo-for-manufacturers", priority: 0.75 },
+    { path: "/b2b-seo-consultant", priority: 0.75 },
     { path: "/contact", priority: 0.75 },
     { path: "/b2b-seo-audit-services", priority: 0.75 },
     { path: "/b2b-seo-services", priority: 0.75 },

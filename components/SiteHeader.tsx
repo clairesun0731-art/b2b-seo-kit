@@ -316,7 +316,7 @@ export default function SiteHeader({ active }: SiteHeaderProps) {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-6 text-sm text-slate-600 lg:flex">
+        <nav className="hidden items-center gap-6 text-sm text-slate-600 xl:flex">
           {dropdowns.map((dropdown) => (
             <DesktopDropdown
               key={dropdown.id}
@@ -330,6 +330,7 @@ export default function SiteHeader({ active }: SiteHeaderProps) {
           ))}
 
           <a href="/b2b-seo-services" className="font-semibold text-blue-700 hover:underline">SEO Services</a>
+          <a className="px-4 py-3 font-medium hover:text-blue-700 xl:p-0" href="/case-studies">Case Studies</a>
           <a
             href="/blog/"
             className={
@@ -365,7 +366,7 @@ export default function SiteHeader({ active }: SiteHeaderProps) {
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
             onClick={() => setMobileOpen((open) => !open)}
-            className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 lg:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 xl:hidden"
           >
             <span className="sr-only">Open navigation menu</span>
             <span aria-hidden="true" className="grid gap-1">
@@ -378,7 +379,7 @@ export default function SiteHeader({ active }: SiteHeaderProps) {
       </div>
 
       {mobileOpen ? (
-        <div id="mobile-menu" className="max-h-[calc(100vh-65px)] overflow-y-auto border-t border-slate-200 bg-white px-4 py-4 lg:hidden">
+        <div id="mobile-menu" className="max-h-[calc(100vh-65px)] overflow-y-auto border-t border-slate-200 bg-white px-4 py-4 xl:hidden">
           <div className="mx-auto grid max-w-6xl gap-3">
             {dropdowns.map((dropdown) => (
               <MobileDropdown
@@ -392,6 +393,7 @@ export default function SiteHeader({ active }: SiteHeaderProps) {
             ))}
 
             <a href="/b2b-seo-services" className="px-4 py-3 text-sm font-semibold text-blue-700">SEO Services</a>
+          <a className="px-4 py-3 font-medium hover:text-blue-700 xl:p-0" href="/case-studies">Case Studies</a>
             <a
               href="/blog/"
               className={

@@ -371,6 +371,11 @@ export default function B2BSEOKitPage() {
             </div>
           </section>
           <Offer />
+          <section className="mx-auto max-w-4xl px-5 py-10">
+            <h2 className="text-2xl font-bold tracking-tight text-slate-900">Which B2B SEO tool should you use first?</h2>
+            <p className="my-4 leading-7 text-slate-600">If a product page is missing from search, start with the audit. If two pages compete for the same query, use the keyword template to assign one primary URL. If a guide brings visits but no inquiries, use the brief generator to plan a comparison and link it to a relevant service. Track the next click and the resulting inquiry separately.</p>
+            <a href="/case-studies" className="font-semibold text-blue-700 hover:underline">See two project examples →</a>
+          </section>
 
           {/* ── 2. Quick Answer (GEO/AI-friendly) ── */}
           <section className="py-10 px-4 sm:px-6 bg-white border-y border-slate-200">
