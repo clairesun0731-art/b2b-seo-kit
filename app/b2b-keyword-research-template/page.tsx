@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Use this free B2B keyword research template to map problem, solution, product, comparison, and industry keywords to the right pages and lead paths.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/b2b-keyword-research-template/",
+    canonical: "https://www.b2bseokit.com/b2b-keyword-research-template",
   },
   openGraph: {
     title: "B2B Keyword Research Template - Map Keywords to Leads and Pages",
     description:
       "Use this free B2B keyword research template to map problem, solution, product, comparison, and industry keywords to the right pages and lead paths.",
-    url: "https://www.b2bseokit.com/b2b-keyword-research-template/",
+    url: "https://www.b2bseokit.com/b2b-keyword-research-template",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -206,10 +206,10 @@ export default function B2BKeywordResearchTemplatePage() {
           <RelatedToolsSection
             title="Continue your B2B SEO workflow"
             links={[
-              { label: "Turn this into an SEO strategy", href: "/b2b-seo-strategy/" },
-              { label: "Use a reusable SEO template", href: "/b2b-seo-template/" },
-              { label: "Create a content brief", href: "/b2b-seo-brief-generator/" },
-              { label: "Audit your current site first", href: "/b2b-seo-audit/" },
+              { label: "Turn this into an SEO strategy", href: "/b2b-seo-strategy" },
+              { label: "Use a reusable SEO template", href: "/b2b-seo-template" },
+              { label: "Create a content brief", href: "/b2b-seo-brief-generator" },
+              { label: "See a manufacturer’s keyword map", href: "/seo-for-manufacturers" },
             ]}
           />
 

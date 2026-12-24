@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Practical guides on B2B SEO, lead generation, calculators, ROAS, CPL, CPM, internal links, and conversion paths.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/blog/",
+    canonical: "https://www.b2bseokit.com/blog",
   },
   openGraph: {
     title: "B2B SEO & Lead Generation Blog | B2B SEO Kit",
     description:
       "Practical guides on B2B SEO, lead generation, calculators, ROAS, CPL, CPM, internal links, and conversion paths.",
-    url: "https://www.b2bseokit.com/blog/",
+    url: "https://www.b2bseokit.com/blog",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -32,28 +32,28 @@ export const metadata: Metadata = {
 const articles = [
   {
     title: "How to Calculate Cost per Lead for B2B Campaigns",
-    href: "/how-to-calculate-cost-per-lead/",
+    href: "/how-to-calculate-cost-per-lead",
     description:
       "Learn how to calculate CPL and cost per qualified lead before scaling campaigns.",
     label: "CPL",
   },
   {
     title: "How to Estimate B2B Leads from Website Traffic",
-    href: "/estimate-leads-from-website-traffic/",
+    href: "/estimate-leads-from-website-traffic",
     description:
       "Estimate leads, customers, revenue, CPL, and customer cost from website traffic.",
     label: "Lead Forecasting",
   },
   {
     title: "How to Calculate ROAS for B2B Google Ads",
-    href: "/how-to-calculate-roas/",
+    href: "/how-to-calculate-roas",
     description:
       "Calculate ROAS and understand why B2B teams should compare it with lead quality.",
     label: "ROAS",
   },
   {
     title: "What Is CPM and How Should B2B Teams Use It?",
-    href: "/what-is-cpm/",
+    href: "/what-is-cpm",
     description:
       "Learn how CPM works and why impressions should be reviewed with downstream lead metrics.",
     label: "CPM",
@@ -206,10 +206,10 @@ export default function BlogPage() {
           <RelatedToolsSection
             title="Use the calculators with these guides"
             links={[
-              { label: "B2B Lead Generation Calculators", href: "/b2b-lead-generation-calculators/" },
-              { label: "Lead Cost Calculator", href: "/lead-cost-calculator/" },
-              { label: "ROAS Calculator", href: "/roas-calculator/" },
-              { label: "CPM Calculator", href: "/cpm-calculator/" },
+              { label: "B2B Lead Generation Calculators", href: "/b2b-lead-generation-calculators" },
+              { label: "Lead Cost Calculator", href: "/lead-cost-calculator" },
+              { label: "ROAS Calculator", href: "/roas-calculator" },
+              { label: "CPM Calculator", href: "/cpm-calculator" },
             ]}
           />
 

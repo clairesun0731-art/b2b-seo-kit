@@ -1,3 +1,4 @@
+import { Offer } from "@/components/Consulting";
 import type { Metadata } from "next";
 import Script from "next/script";
 import SiteFooter from "@/components/SiteFooter";
@@ -227,35 +228,35 @@ const hubToolCopy: Partial<
     }
   >
 > = {
-  "/b2b-seo-audit/": {
+  "/b2b-seo-audit": {
     label: "Audit",
     name: "B2B SEO Audit Generator",
     description:
       "Find what to fix first across technical basics, product and solution pages, internal links, AI search readiness, and lead paths.",
     cta: "Run the audit first",
   },
-  "/b2b-seo-strategy/": {
+  "/b2b-seo-strategy": {
     label: "Strategy",
     name: "B2B SEO Strategy Workflow Generator",
     description:
       "Turn keyword research into page priorities, content workflows, internal links, commercial page fixes, and conversion paths.",
     cta: "Build the strategy workflow",
   },
-  "/b2b-seo-brief-generator/": {
+  "/b2b-seo-brief-generator": {
     label: "Brief",
     name: "B2B SEO Brief Generator",
     description:
       "Create a B2B content brief with search intent, buyer stage, outline, proof points, CTA guidance, and internal link suggestions.",
     cta: "Create a content brief",
   },
-  "/b2b-seo-template/": {
+  "/b2b-seo-template": {
     label: "Template",
     name: "B2B SEO Template",
     description:
       "Generate a practical planning template for page types, keywords, content tasks, internal links, and lead conversion paths.",
     cta: "Generate the SEO template",
   },
-  "/b2b-keyword-research-template/": {
+  "/b2b-keyword-research-template": {
     label: "Keywords",
     name: "B2B Keyword Research Template",
     description:
@@ -289,7 +290,7 @@ const leanTeamQuestions = [
 
 const faqs = faqSchema.mainEntity;
 const hubTools = seoTools
-  .filter((tool) => tool.href !== "/b2b-seo-kit/")
+  .filter((tool) => tool.href !== "/b2b-seo-kit")
   .map((tool) => {
     const copy = hubToolCopy[tool.href];
 
@@ -368,6 +369,12 @@ export default function B2BSEOKitPage() {
                 export businesses.
               </p>
             </div>
+          </section>
+          <Offer />
+          <section className="mx-auto max-w-4xl px-5 py-10">
+            <h2 className="text-2xl font-bold tracking-tight text-slate-900">Which B2B SEO tool should you use first?</h2>
+            <p className="my-4 leading-7 text-slate-600">If a product page is missing from search, start with the audit. If two pages compete for the same query, use the keyword template to assign one primary URL. If a guide brings visits but no inquiries, use the brief generator to plan a comparison and link it to a relevant service. Track the next click and the resulting inquiry separately.</p>
+            <a href="/case-studies" className="font-semibold text-blue-700 hover:underline">See two project examples →</a>
           </section>
 
           {/* ── 2. Quick Answer (GEO/AI-friendly) ── */}

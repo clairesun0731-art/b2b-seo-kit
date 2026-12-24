@@ -738,16 +738,13 @@ export default function B2BSEOStrategyPage() {
           </section>
 
           <RelatedToolsSection
-            title="Related B2B SEO tools"
+            eyebrow="Next steps"
+            title="Put your strategy into practice"
             links={[
-              { label: "B2B SEO Audit Generator", href: "/b2b-seo-audit" },
-              { label: "Explore free B2B SEO tools", href: "/b2b-seo-kit" },
-              { label: "Use a reusable SEO template", href: "/b2b-seo-template" },
-              {
-                label: "Build a keyword research map",
-                href: "/b2b-keyword-research-template",
-              },
-              { label: "Plan your next content brief", href: "/b2b-seo-brief-generator" },
+              { label: "Map buyer searches to pages", href: "/b2b-keyword-research-template" },
+              { label: "Plan a content brief", href: "/b2b-seo-brief-generator" },
+              { label: "Estimate leads from organic traffic", href: "/estimate-leads-from-website-traffic" },
+              { label: "Review your plan with an SEO consultant", href: "/b2b-seo-consultant" },
             ]}
           />
 
@@ -879,3 +876,4 @@ export default function B2BSEOStrategyPage() {
     </>
   );
 }
+

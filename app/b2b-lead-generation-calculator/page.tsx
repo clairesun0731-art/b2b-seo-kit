@@ -1,3 +1,4 @@
+import { Offer } from "@/components/Consulting";
 import type { Metadata } from "next";
 import Script from "next/script";
 import RelatedToolsSection from "@/components/RelatedToolsSection";
@@ -10,13 +11,13 @@ export const metadata: Metadata = {
   description:
     "Estimate website leads, customers, revenue, cost per lead, and customer acquisition cost from traffic, conversion rates, deal value, and marketing spend.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/b2b-lead-generation-calculator/",
+    canonical: "https://www.b2bseokit.com/b2b-lead-generation-calculator",
   },
   openGraph: {
     title: "B2B Lead Generation Calculator | Estimate Leads, Revenue & CPL",
     description:
       "Estimate website leads, customers, revenue, cost per lead, and customer acquisition cost from traffic, conversion rates, deal value, and marketing spend.",
-    url: "https://www.b2bseokit.com/b2b-lead-generation-calculator/",
+    url: "https://www.b2bseokit.com/b2b-lead-generation-calculator",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -156,10 +157,10 @@ export default function B2BLeadGenerationCalculatorPage() {
                   Estimate your lead funnel
                 </a>
                 <a
-                  href="/b2b-seo-strategy/"
+                  href="/estimate-leads-from-website-traffic"
                   className="w-full rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:w-auto"
                 >
-                  Build the SEO workflow &rarr;
+                  Estimate leads from website traffic &rarr;
                 </a>
               </div>
             </div>
@@ -183,6 +184,11 @@ export default function B2BLeadGenerationCalculatorPage() {
           </section>
 
           <B2BLeadGenerationCalculator />
+          <section className="mx-auto max-w-4xl px-5 py-8">
+            <h2 className="text-2xl font-bold">Check the sales assumption behind your forecast</h2>
+            <p className="mt-3 leading-7 text-slate-600">At 2,000 visits and a 2% inquiry rate, expect 40 inquiries. If sales accepts one in four, that leaves 10 qualified leads. At a 20% close rate, that’s two customers. Run this separately for guides and product pages before deciding where to spend your next content budget.</p>
+          </section>
+          <Offer kind="leads" />
 
           <section className="border-y border-slate-200 bg-white px-4 py-16 sm:px-6">
             <div className="mx-auto max-w-3xl space-y-10">
@@ -198,10 +204,10 @@ export default function B2BLeadGenerationCalculatorPage() {
           <RelatedToolsSection
             title="Improve the B2B lead funnel"
             links={[
-              { label: "Calculate cost per lead", href: "/lead-cost-calculator/" },
-              { label: "Audit your current lead paths", href: "/b2b-seo-audit/" },
-              { label: "Build a B2B SEO strategy", href: "/b2b-seo-strategy/" },
-              { label: "Explore all B2B SEO tools", href: "/b2b-seo-kit/" },
+              { label: "Calculate cost per lead", href: "/lead-cost-calculator" },
+              { label: "Audit your current lead paths", href: "/b2b-seo-audit" },
+              { label: "Build a B2B SEO strategy", href: "/b2b-seo-strategy" },
+              { label: "Explore all B2B SEO tools", href: "/b2b-seo-kit" },
             ]}
           />
 

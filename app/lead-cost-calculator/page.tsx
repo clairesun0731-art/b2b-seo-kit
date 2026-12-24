@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Calculate cost per lead and cost per qualified lead from your marketing spend. Built for B2B marketers, SaaS teams, agencies, and consultants.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/lead-cost-calculator/",
+    canonical: "https://www.b2bseokit.com/lead-cost-calculator",
   },
   openGraph: {
     title: "Lead Cost Calculator | Calculate Cost Per Lead",
     description:
       "Calculate cost per lead and cost per qualified lead from your marketing spend. Built for B2B marketers, SaaS teams, agencies, and consultants.",
-    url: "https://www.b2bseokit.com/lead-cost-calculator/",
+    url: "https://www.b2bseokit.com/lead-cost-calculator",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -156,10 +156,10 @@ export default function LeadCostCalculatorPage() {
                   Calculate lead cost
                 </a>
                 <a
-                  href="/b2b-seo-audit/"
+                  href="/how-to-calculate-cost-per-lead"
                   className="w-full rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:w-auto"
                 >
-                  Audit lead paths first &rarr;
+                  How to calculate cost per lead &rarr;
                 </a>
               </div>
             </div>
@@ -199,11 +199,11 @@ export default function LeadCostCalculatorPage() {
             links={[
               {
                 label: "Estimate the full B2B lead funnel",
-                href: "/b2b-lead-generation-calculator/",
+                href: "/b2b-lead-generation-calculator",
               },
-              { label: "Audit your lead paths", href: "/b2b-seo-audit/" },
-              { label: "Build a B2B SEO strategy", href: "/b2b-seo-strategy/" },
-              { label: "Explore all B2B SEO tools", href: "/b2b-seo-kit/" },
+              { label: "Audit your lead paths", href: "/b2b-seo-audit" },
+              { label: "Build a B2B SEO strategy", href: "/b2b-seo-strategy" },
+              { label: "Explore all B2B SEO tools", href: "/b2b-seo-kit" },
             ]}
           />
 

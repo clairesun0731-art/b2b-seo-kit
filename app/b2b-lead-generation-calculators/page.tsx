@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Use free B2B lead generation calculators to estimate cost per lead, ROAS, CPM, website leads, customers, and conversion gaps.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/b2b-lead-generation-calculators/",
+    canonical: "https://www.b2bseokit.com/b2b-lead-generation-calculators",
   },
   openGraph: {
     title: "B2B Lead Generation Calculators | B2B SEO Kit",
     description:
       "Use free B2B lead generation calculators to estimate cost per lead, ROAS, CPM, website leads, customers, and conversion gaps.",
-    url: "https://www.b2bseokit.com/b2b-lead-generation-calculators/",
+    url: "https://www.b2bseokit.com/b2b-lead-generation-calculators",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "website",
@@ -115,10 +115,10 @@ export default function B2BLeadGenerationCalculatorsPage() {
                   Explore calculators
                 </a>
                 <a
-                  href="/b2b-seo-audit/"
+                  href="/blog"
                   className="w-full rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:w-auto"
                 >
-                  Audit traffic-to-lead gaps &rarr;
+                  Browse marketing guides &rarr;
                 </a>
               </div>
             </div>
@@ -206,12 +206,13 @@ export default function B2BLeadGenerationCalculatorsPage() {
           </section>
 
           <RelatedToolsSection
-            title="Connect calculators to the SEO workflow"
+            eyebrow="Next steps"
+            title="How to interpret your results"
             links={[
-              { label: "Run a B2B SEO audit", href: "/b2b-seo-audit/" },
-              { label: "Build a B2B SEO strategy", href: "/b2b-seo-strategy/" },
-              { label: "Explore the B2B SEO Kit", href: "/b2b-seo-kit/" },
-              { label: "Create a content brief", href: "/b2b-seo-brief-generator/" },
+              { label: "How to calculate cost per lead", href: "/how-to-calculate-cost-per-lead" },
+              { label: "Estimate leads from website traffic", href: "/estimate-leads-from-website-traffic" },
+              { label: "How to calculate ROAS", href: "/how-to-calculate-roas" },
+              { label: "What CPM tells you about ad costs", href: "/what-is-cpm" },
             ]}
           />
 

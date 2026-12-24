@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Learn what CPM means, how to calculate CPM, and how B2B teams should use it alongside leads, ROAS, and revenue.",
   alternates: {
-    canonical: "https://www.b2bseokit.com/what-is-cpm/",
+    canonical: "https://www.b2bseokit.com/what-is-cpm",
   },
   openGraph: {
     title: "What Is CPM? Guide for B2B Teams",
     description:
       "Learn what CPM means, how to calculate CPM, and how B2B teams should use it alongside leads, ROAS, and revenue.",
-    url: "https://www.b2bseokit.com/what-is-cpm/",
+    url: "https://www.b2bseokit.com/what-is-cpm",
     siteName: "B2B SEO Kit",
     images: ["/logo.webp"],
     type: "article",
@@ -81,11 +81,11 @@ export default function WhatIsCpmPage() {
         title: "Want to calculate your own impression cost?",
         body: (
           <p>
-            Use the free <a className="text-blue-700 hover:underline" href="/cpm-calculator/">CPM Calculator</a>, then compare
+            Use the free CPM Calculator, then compare
             the result with lead cost and ROAS before judging campaign performance.
           </p>
         ),
-        href: "/cpm-calculator/",
+        href: "/cpm-calculator",
         label: "Calculate CPM",
       }}
       bottomCta={{
@@ -96,23 +96,20 @@ export default function WhatIsCpmPage() {
             reach does not get mistaken for qualified demand.
           </p>
         ),
-        href: "/b2b-lead-generation-calculators/",
+        href: "/b2b-lead-generation-calculators",
         label: "Explore B2B lead generation calculators",
       }}
       relatedCalculator={{
         title: "ROAS Calculator",
-        href: "/roas-calculator/",
+        href: "/roas-calculator",
         description:
           "Compare impression efficiency with revenue efficiency so CPM does not get judged without business context.",
       }}
       relatedTools={[
-        { label: "CPM Calculator", href: "/cpm-calculator/" },
-        { label: "Compare ROAS", href: "/roas-calculator/" },
-        { label: "Calculate cost per lead", href: "/lead-cost-calculator/" },
-        {
-          label: "B2B lead generation calculators",
-          href: "/b2b-lead-generation-calculators/",
-        },
+        { label: "How to calculate ROAS", href: "/how-to-calculate-roas" },
+        { label: "Estimate leads from website traffic", href: "/estimate-leads-from-website-traffic" },
+        { label: "All B2B marketing guides", href: "/blog" },
+        { label: "Forecast leads from traffic", href: "/b2b-lead-generation-calculator" },
       ]}
       faqs={faqs}
     >
@@ -188,10 +185,10 @@ export default function WhatIsCpmPage() {
           ]}
         />
         <p>
-          Use the <a className="text-blue-700 hover:underline" href="/cpm-calculator/">CPM Calculator</a>{" "}
+          Use the <a className="text-blue-700 hover:underline" href="/cpm-calculator">CPM Calculator</a>{" "}
           to calculate impression cost, then compare the result with the{" "}
-          <a className="text-blue-700 hover:underline" href="/lead-cost-calculator/">Lead Cost Calculator</a>{" "}
-          and <a className="text-blue-700 hover:underline" href="/roas-calculator/">ROAS Calculator</a>.
+          <a className="text-blue-700 hover:underline" href="/lead-cost-calculator">Lead Cost Calculator</a>{" "}
+          and <a className="text-blue-700 hover:underline" href="/roas-calculator">ROAS Calculator</a>.
         </p>
       </ArticleSection>
 
@@ -241,7 +238,7 @@ export default function WhatIsCpmPage() {
         </p>
         <p>
           If you are planning multiple campaigns, the{" "}
-          <a className="text-blue-700 hover:underline" href="/b2b-lead-generation-calculators/">B2B Lead Generation Calculators hub</a>{" "}
+          <a className="text-blue-700 hover:underline" href="/b2b-lead-generation-calculators">B2B Lead Generation Calculators hub</a>{" "}
           can help compare CPM, CPL, ROAS, and funnel assumptions.
         </p>
       </ArticleSection>

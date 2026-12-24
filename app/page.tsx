@@ -1,17 +1,18 @@
+import { Founder } from "@/components/Consulting";
 import type { Metadata } from "next";
 import Script from "next/script";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 
 export const metadata: Metadata = {
-  title: "Practical B2B SEO Tools for Lean Teams | B2B SEO Kit",
+  title: "Free B2B SEO Tools & Consulting | B2B SEO Kit",
   description:
     "Use practical B2B SEO tools to find what to fix first, build a B2B SEO strategy, map keywords to pages, create briefs, and turn search visibility into qualified leads.",
   alternates: {
     canonical: "https://www.b2bseokit.com/",
   },
   openGraph: {
-    title: "Practical B2B SEO Tools for Lean Teams | B2B SEO Kit",
+    title: "Free B2B SEO Tools & Consulting | B2B SEO Kit",
     description:
       "A calm B2B SEO workspace for audits, strategy workflows, keyword mapping, content briefs, internal links, conversion paths, and AI search readiness.",
     url: "https://www.b2bseokit.com/",
@@ -21,88 +22,49 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Practical B2B SEO Tools for Lean Teams | B2B SEO Kit",
+    title: "Free B2B SEO Tools & Consulting | B2B SEO Kit",
     description:
       "Find what to fix first, build a practical SEO workflow, and connect B2B search visibility to qualified leads.",
     images: ["/logo.webp"],
   },
 };
 
-const toolCategories = [
-  {
-    label: "Audit & Strategy",
-    title: "Find what to fix first",
-    description:
-      "Start with a focused B2B SEO audit, then turn the gaps into a practical strategy workflow.",
-    href: "/b2b-seo-audit/",
-    secondaryHref: "/b2b-seo-strategy/",
-    cta: "Run the audit",
-  },
-  {
-    label: "Keyword & Content",
-    title: "Map keywords to useful pages",
-    description:
-      "Turn B2B keywords into page types, briefs, templates, and commercial content priorities.",
-    href: "/b2b-keyword-research-template/",
-    secondaryHref: "/b2b-seo-brief-generator/",
-    cta: "Build a keyword map",
-  },
-  {
-    label: "Lead Generation Calculators",
-    title: "Connect traffic to leads",
-    description:
-      "Estimate cost per lead, ROAS, CPM, and website visitor-to-lead conversion gaps.",
-    href: "/b2b-lead-generation-calculators/",
-    secondaryHref: "/lead-cost-calculator/",
-    cta: "Explore calculators",
-  },
-  {
-    label: "AI Search / GEO Readiness",
-    title: "Structure pages for AI discovery",
-    description:
-      "Add direct answers, FAQs, entity-rich sections, and comparison content that AI search can understand.",
-    href: "/b2b-seo-kit/",
-    secondaryHref: "/b2b-seo-audit/",
-    cta: "Explore the toolkit",
-  },
-] as const;
-
 const workflowSteps = [
   {
     step: "1",
     title: "Run the B2B SEO Audit",
     description: "Identify the highest-priority technical, content, internal linking, and conversion gaps.",
-    href: "/b2b-seo-audit/",
+    href: "/b2b-seo-audit",
   },
   {
     step: "2",
     title: "Build your B2B SEO Strategy",
     description: "Turn the audit into a workflow for pages, keywords, content, links, and lead paths.",
-    href: "/b2b-seo-strategy/",
+    href: "/b2b-seo-strategy",
   },
   {
     step: "3",
     title: "Map keywords to page types",
     description: "Separate commercial, educational, comparison, and template keywords before writing.",
-    href: "/b2b-keyword-research-template/",
+    href: "/b2b-keyword-research-template",
   },
   {
     step: "4",
     title: "Create SEO briefs",
     description: "Give writers and AI tools a clear B2B brief with intent, outline, proof, CTA, and links.",
-    href: "/b2b-seo-brief-generator/",
+    href: "/b2b-seo-brief-generator",
   },
   {
     step: "5",
     title: "Strengthen commercial pages",
     description: "Improve titles, headings, proof blocks, FAQs, CTAs, and conversion paths on money pages.",
-    href: "/b2b-seo-template/",
+    href: "/b2b-seo-template",
   },
   {
     step: "6",
     title: "Track leads and conversions",
     description: "Use calculators to connect traffic, spend, conversion rates, lead cost, and pipeline outcomes.",
-    href: "/b2b-lead-generation-calculators/",
+    href: "/b2b-lead-generation-calculators",
   },
 ] as const;
 
@@ -110,49 +72,49 @@ const featuredTools = [
   {
     name: "B2B SEO Audit Generator",
     description: "Find what to fix first across B2B SEO, content, internal links, and conversion paths.",
-    href: "/b2b-seo-audit/",
+    href: "/b2b-seo-audit",
     cta: "Run audit",
   },
   {
     name: "B2B SEO Strategy Workflow Generator",
     description: "Build a practical B2B SEO workflow from goals, buyers, pages, and content stage.",
-    href: "/b2b-seo-strategy/",
+    href: "/b2b-seo-strategy",
     cta: "Build strategy",
   },
   {
     name: "B2B Keyword Research Template",
     description: "Map B2B keywords to commercial, educational, comparison, and support pages.",
-    href: "/b2b-keyword-research-template/",
+    href: "/b2b-keyword-research-template",
     cta: "Map keywords",
   },
   {
     name: "B2B SEO Brief Generator",
     description: "Turn target keywords into usable B2B content briefs with CTA and internal link guidance.",
-    href: "/b2b-seo-brief-generator/",
+    href: "/b2b-seo-brief-generator",
     cta: "Create brief",
   },
   {
     name: "B2B SEO Template Generator",
     description: "Create a lightweight planning template for SEO execution across pages and links.",
-    href: "/b2b-seo-template/",
+    href: "/b2b-seo-template",
     cta: "Create template",
   },
   {
     name: "Cost per Lead Calculator",
     description: "Calculate cost per lead and cost per qualified lead for B2B campaigns and channels.",
-    href: "/lead-cost-calculator/",
+    href: "/lead-cost-calculator",
     cta: "Calculate CPL",
   },
   {
     name: "ROAS Calculator",
     description: "Understand how paid campaigns connect ad spend, revenue, and acquisition efficiency.",
-    href: "/roas-calculator/",
+    href: "/roas-calculator",
     cta: "Calculate ROAS",
   },
   {
     name: "Website Visitor to Lead Calculator",
     description: "Estimate leads, customers, revenue, and funnel efficiency from website traffic.",
-    href: "/b2b-lead-generation-calculator/",
+    href: "/b2b-lead-generation-calculator",
     cta: "Estimate leads",
   },
 ] as const;
@@ -230,25 +192,24 @@ export default function Home() {
                 B2B SEO Kit
               </p>
               <h1 className="mb-5 text-4xl font-bold leading-tight tracking-tight text-slate-900 sm:text-6xl">
-                Practical B2B SEO Tools for Lean Teams
+                Free B2B SEO Tools for Lean Teams
               </h1>
               <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-slate-600 sm:text-xl">
-                Find what to fix first, build a B2B SEO strategy, and turn search visibility into
-                qualified leads.
+                Find the pages that need work, map buyer searches to your offer and plan a clearer path to a quote request.
               </p>
 
               <div className="mb-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <a
-                  href="/b2b-seo-audit/"
+                  href="/b2b-seo-audit"
                   className="w-full rounded-2xl bg-blue-600 px-7 py-3.5 text-base font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 sm:w-auto"
                 >
                   Run Free B2B SEO Audit
                 </a>
                 <a
-                  href="/b2b-seo-strategy/"
+                  href="/b2b-seo-services"
                   className="w-full rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:w-auto"
                 >
-                  Build a B2B SEO Strategy
+                  Explore SEO Services
                 </a>
               </div>
 
@@ -257,6 +218,7 @@ export default function Home() {
               </p>
             </div>
           </section>
+          <Founder />
 
           <section className="border-y border-slate-200 bg-white px-4 py-10 sm:px-6">
             <div className="mx-auto max-w-3xl">
@@ -270,65 +232,19 @@ export default function Home() {
                 B2B teams should first fix indexable commercial pages, clear keyword-to-page
                 mapping, internal links from educational content to money pages, conversion paths
                 from SEO traffic to leads, and AI search / GEO readiness. Start with the{" "}
-                <a href="/b2b-seo-audit/" className="font-semibold text-blue-600 hover:underline">
+                <a href="/b2b-seo-audit" className="font-semibold text-blue-600 hover:underline">
                   B2B SEO Audit
                 </a>
                 , turn the findings into a{" "}
-                <a href="/b2b-seo-strategy/" className="font-semibold text-blue-600 hover:underline">
+                <a href="/b2b-seo-strategy" className="font-semibold text-blue-600 hover:underline">
                   B2B SEO Strategy
                 </a>
                 , then use the{" "}
-                <a href="/b2b-seo-kit/" className="font-semibold text-blue-600 hover:underline">
+                <a href="/b2b-seo-kit" className="font-semibold text-blue-600 hover:underline">
                   full B2B SEO Kit
                 </a>{" "}
                 to plan briefs, links, templates, calculators, and commercial page improvements.
               </p>
-            </div>
-          </section>
-
-          <section className="px-4 py-16 sm:px-6">
-            <div className="mx-auto max-w-6xl">
-              <div className="mb-8 text-center">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-blue-600">
-                  Tool Categories
-                </p>
-                <h2 className="text-3xl font-bold tracking-tight text-slate-900">
-                  Choose the workflow you need today
-                </h2>
-              </div>
-
-              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-                {toolCategories.map((category) => (
-                  <article
-                    key={category.label}
-                    className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
-                  >
-                    <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-blue-600">
-                      {category.label}
-                    </p>
-                    <h3 className="mb-2 text-lg font-semibold text-slate-900">
-                      {category.title}
-                    </h3>
-                    <p className="mb-5 text-sm leading-relaxed text-slate-600">
-                      {category.description}
-                    </p>
-                    <div className="mt-auto grid gap-2">
-                      <a
-                        href={category.href}
-                        className="text-sm font-semibold text-blue-600 hover:underline"
-                      >
-                        {category.cta}
-                      </a>
-                      <a
-                        href={category.secondaryHref}
-                        className="text-sm text-slate-500 hover:text-slate-900"
-                      >
-                        Related workflow
-                      </a>
-                    </div>
-                  </article>
-                ))}
-              </div>
             </div>
           </section>
 
@@ -379,7 +295,7 @@ export default function Home() {
                     Free tools for B2B SEO, GEO, and lead generation
                   </h2>
                 </div>
-                <a href="/b2b-seo-kit/" className="text-sm font-semibold text-blue-600 hover:underline">
+                <a href="/b2b-seo-kit" className="text-sm font-semibold text-blue-600 hover:underline">
                   Explore the full B2B SEO Kit
                 </a>
               </div>
@@ -453,26 +369,10 @@ export default function Home() {
                   tied to real lead outcomes.
                 </p>
               </div>
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                <a
-                  href="/b2b-seo-audit/"
-                  className="rounded-2xl bg-blue-600 px-5 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-blue-700"
-                >
-                  Run the audit
-                </a>
-                <a
-                  href="/b2b-seo-strategy/"
-                  className="rounded-2xl border border-slate-200 bg-white px-5 py-3 text-center text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50"
-                >
-                  Build the strategy
-                </a>
-                <a
-                  href="/b2b-seo-kit/"
-                  className="rounded-2xl border border-slate-200 bg-white px-5 py-3 text-center text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50"
-                >
-                  Explore the kit
-                </a>
-              </div>
+              <p className="mt-6 text-sm leading-7 text-slate-700">
+                For a worked example, <a className="font-semibold text-blue-700 hover:underline" href="/estimate-leads-from-website-traffic">estimate leads from website traffic</a>{" "}
+                or browse the <a className="font-semibold text-blue-700 hover:underline" href="/blog">B2B marketing guides</a>.
+              </p>
             </div>
           </section>
 
@@ -502,28 +402,15 @@ export default function Home() {
           <section className="px-4 py-16 sm:px-6">
             <div className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm sm:p-10">
               <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-blue-600">
-                Start Here
+                Independent SEO support
               </p>
-              <h2 className="text-3xl font-bold text-slate-900">
-                Start with a free B2B SEO audit
-              </h2>
-              <p className="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-slate-600">
-                Get a clear first pass on what to fix before you build more content, rewrite
-                commercial pages, or expand into AI search visibility.
+              <h2 className="text-3xl font-bold text-slate-900">Which page should you fix first?</h2>
+              <p className="mx-auto mt-4 max-w-xl leading-7 text-slate-600">
+                Send Claire a product or service page and describe the inquiries you want. She’ll suggest a scope for reviewing where buyers get stuck.
               </p>
-              <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
-                <a
-                  href="/b2b-seo-audit/"
-                  className="rounded-2xl bg-blue-600 px-7 py-3.5 text-base font-semibold text-white shadow-sm transition-colors hover:bg-blue-700"
-                >
-                  Run Free B2B SEO Audit
-                </a>
-                <a
-                  href="/b2b-seo-kit/"
-                  className="rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50"
-                >
-                  Explore the full B2B SEO Kit
-                </a>
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-5 font-semibold">
+                <a href="/contact#inquiry" className="rounded-xl bg-blue-600 px-5 py-3 text-white hover:bg-blue-700">Discuss your project</a>
+                <a href="/b2b-seo-audit-services" className="text-blue-700 hover:underline">See what a manual audit includes →</a>
               </div>
             </div>
           </section>
