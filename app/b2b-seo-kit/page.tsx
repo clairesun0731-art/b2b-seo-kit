@@ -1,3 +1,4 @@
+import { Offer } from "@/components/Consulting";
 import type { Metadata } from "next";
 import Script from "next/script";
 import SiteFooter from "@/components/SiteFooter";
@@ -369,6 +370,7 @@ export default function B2BSEOKitPage() {
               </p>
             </div>
           </section>
+          <Offer />
 
           {/* ── 2. Quick Answer (GEO/AI-friendly) ── */}
           <section className="py-10 px-4 sm:px-6 bg-white border-y border-slate-200">

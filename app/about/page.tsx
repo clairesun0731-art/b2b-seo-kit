@@ -1,3 +1,4 @@
+import { Offer } from "@/components/Consulting";
 import type { Metadata } from "next";
 import Script from "next/script";
 import SiteFooter from "@/components/SiteFooter";
@@ -92,6 +93,7 @@ export default function AboutPage() {
               </div>
             </div>
           </section>
+          <Offer />
 
           <section className="border-y border-slate-200 bg-white px-4 py-16 sm:px-6">
             <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[1fr_1.1fr] md:items-start">

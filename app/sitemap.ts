@@ -4,6 +4,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.b2bseokit.com";
 
   const routes = [
+    { path: "/contact", priority: 0.75 },
+    { path: "/b2b-seo-audit-services", priority: 0.75 },
+    { path: "/b2b-seo-services", priority: 0.75 },
     { path: "/", priority: 1 },
     { path: "/blog", priority: 0.75 },
     { path: "/b2b-seo-kit", priority: 0.8 },
@@ -26,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return routes.map((route) => ({
-    url: route.path === "/" ? `${baseUrl}/` : `${baseUrl}${route.path}/`,
+    url: route.path === "/" ? `${baseUrl}/` : `${baseUrl}${route.path}`,
     lastModified: new Date(),
     changeFrequency: "weekly",
     priority: route.priority,

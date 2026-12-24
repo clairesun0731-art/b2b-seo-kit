@@ -1,5 +1,6 @@
 "use client";
 
+import { Offer } from "@/components/Offer";
 import { useMemo, useState } from "react";
 
 const websiteTypes = [
@@ -822,6 +823,7 @@ export default function AuditGenerator() {
                     Explore all free B2B SEO tools →
                   </a>
                 </div>
+          <Offer kind="audit" />
               </div>
             )}
           </div>

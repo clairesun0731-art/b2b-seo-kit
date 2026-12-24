@@ -1,17 +1,18 @@
+import { Founder } from "@/components/Consulting";
 import type { Metadata } from "next";
 import Script from "next/script";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 
 export const metadata: Metadata = {
-  title: "Practical B2B SEO Tools for Lean Teams | B2B SEO Kit",
+  title: "Free B2B SEO Tools & Consulting | B2B SEO Kit",
   description:
     "Use practical B2B SEO tools to find what to fix first, build a B2B SEO strategy, map keywords to pages, create briefs, and turn search visibility into qualified leads.",
   alternates: {
     canonical: "https://www.b2bseokit.com/",
   },
   openGraph: {
-    title: "Practical B2B SEO Tools for Lean Teams | B2B SEO Kit",
+    title: "Free B2B SEO Tools & Consulting | B2B SEO Kit",
     description:
       "A calm B2B SEO workspace for audits, strategy workflows, keyword mapping, content briefs, internal links, conversion paths, and AI search readiness.",
     url: "https://www.b2bseokit.com/",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Practical B2B SEO Tools for Lean Teams | B2B SEO Kit",
+    title: "Free B2B SEO Tools & Consulting | B2B SEO Kit",
     description:
       "Find what to fix first, build a practical SEO workflow, and connect B2B search visibility to qualified leads.",
     images: ["/logo.webp"],
@@ -230,11 +231,10 @@ export default function Home() {
                 B2B SEO Kit
               </p>
               <h1 className="mb-5 text-4xl font-bold leading-tight tracking-tight text-slate-900 sm:text-6xl">
-                Practical B2B SEO Tools for Lean Teams
+                Free B2B SEO Tools for Lean Teams
               </h1>
               <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-slate-600 sm:text-xl">
-                Find what to fix first, build a B2B SEO strategy, and turn search visibility into
-                qualified leads.
+                Find the pages that need work, map buyer searches to your offer and plan a clearer path to a quote request.
               </p>
 
               <div className="mb-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -245,10 +245,10 @@ export default function Home() {
                   Run Free B2B SEO Audit
                 </a>
                 <a
-                  href="/b2b-seo-strategy/"
+                  href="/b2b-seo-services"
                   className="w-full rounded-2xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-50 sm:w-auto"
                 >
-                  Build a B2B SEO Strategy
+                  Explore SEO Services
                 </a>
               </div>
 
@@ -257,6 +257,7 @@ export default function Home() {
               </p>
             </div>
           </section>
+          <Founder />
 
           <section className="border-y border-slate-200 bg-white px-4 py-10 sm:px-6">
             <div className="mx-auto max-w-3xl">

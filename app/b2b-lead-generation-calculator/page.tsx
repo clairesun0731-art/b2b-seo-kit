@@ -1,3 +1,4 @@
+import { Offer } from "@/components/Consulting";
 import type { Metadata } from "next";
 import Script from "next/script";
 import RelatedToolsSection from "@/components/RelatedToolsSection";
@@ -183,6 +184,7 @@ export default function B2BLeadGenerationCalculatorPage() {
           </section>
 
           <B2BLeadGenerationCalculator />
+          <Offer kind="leads" />
 
           <section className="border-y border-slate-200 bg-white px-4 py-16 sm:px-6">
             <div className="mx-auto max-w-3xl space-y-10">

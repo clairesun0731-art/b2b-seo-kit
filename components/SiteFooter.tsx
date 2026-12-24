@@ -4,7 +4,9 @@ const kitLinks = [
   { label: "Home", href: "/" },
   { label: "B2B SEO Kit", href: "/b2b-seo-kit/" },
   { label: "About", href: "/about/" },
-  { label: "Contact", href: "mailto:hello@b2bseokit.com" },
+  { label: "SEO Services", href: "/b2b-seo-services" },
+  { label: "Manual SEO Audit", href: "/b2b-seo-audit-services" },
+  { label: "Contact Claire", href: "/contact" },
   { label: "Privacy Policy", href: "/privacy/" },
 ] as const;
 
