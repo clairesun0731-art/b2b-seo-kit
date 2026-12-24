@@ -1,428 +1,117 @@
 "use client";
 
-import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import { calculators, explore, services, tools } from "./navigation";
 
 type SiteHeaderProps = {
   active?: "tools" | "use-cases" | "resources" | "blog" | "about" | "audit" | "strategy";
 };
 
-type NavLink = {
-  label: string;
-  href: string;
-  description?: string;
-};
-
-type NavGroup = {
-  label: string;
-  links: readonly NavLink[];
-};
-
-const toolsGroups: readonly NavGroup[] = [
-  {
-    label: "Audit & Strategy",
-    links: [
-      {
-        label: "B2B SEO Audit Generator",
-        href: "/b2b-seo-audit/",
-        description: "Find what to fix first across B2B SEO, content, links, and conversion paths.",
-      },
-      {
-        label: "B2B SEO Strategy Workflow Generator",
-        href: "/b2b-seo-strategy/",
-        description: "Build a practical B2B SEO workflow from your goals, buyers, and content stage.",
-      },
-    ],
-  },
-  {
-    label: "Keyword & Content",
-    links: [
-      {
-        label: "B2B Keyword Research Template",
-        href: "/b2b-keyword-research-template/",
-        description: "Map B2B keywords to commercial, educational, and comparison pages.",
-      },
-      {
-        label: "B2B SEO Brief Generator",
-        href: "/b2b-seo-brief-generator/",
-        description: "Turn target keywords into usable B2B content briefs.",
-      },
-      {
-        label: "B2B SEO Template Generator",
-        href: "/b2b-seo-template/",
-        description: "Create a lightweight planning template for SEO execution.",
-      },
-    ],
-  },
-  {
-    label: "Lead Generation Calculators",
-    links: [
-      {
-        label: "Cost per Lead Calculator",
-        href: "/lead-cost-calculator/",
-        description: "Calculate cost per lead and cost per qualified lead from your campaigns.",
-      },
-      {
-        label: "ROAS Calculator",
-        href: "/roas-calculator/",
-        description: "Check how paid campaigns connect spend, revenue, and pipeline efficiency.",
-      },
-      {
-        label: "CPM Calculator",
-        href: "/cpm-calculator/",
-        description: "Calculate cost per thousand impressions for demand generation campaigns.",
-      },
-      {
-        label: "Website Visitor to Lead Calculator",
-        href: "/b2b-lead-generation-calculator/",
-        description: "Estimate leads, customers, revenue, and funnel efficiency from traffic.",
-      },
-    ],
-  },
+const menus = [
+  { name: "Free Tools", groups: [
+    { title: "SEO tools", links: tools, more: ["All SEO tools", "/b2b-seo-kit"] },
+    { title: "Calculators", links: calculators, more: ["All calculators", "/b2b-lead-generation-calculators"] },
+  ] },
+  { name: "SEO Services", groups: [{ title: "", links: services, more: null }] },
 ] as const;
 
-const useCaseGroups: readonly NavGroup[] = [
-  {
-    label: "By Team",
-    links: [
-      { label: "B2B SaaS Teams", href: "/b2b-seo-strategy/" },
-      { label: "B2B Services", href: "/b2b-seo-audit/" },
-      { label: "Manufacturers / Exporters", href: "/b2b-seo-kit/" },
-      { label: "SEO Consultants & Agencies", href: "/b2b-seo-audit/" },
-    ],
-  },
-  {
-    label: "By Goal",
-    links: [
-      { label: "Generate Qualified Leads", href: "/b2b-lead-generation-calculators/" },
-      { label: "Improve Commercial Pages", href: "/b2b-seo-audit/" },
-      { label: "Build Internal Links", href: "/b2b-seo-strategy/" },
-      { label: "Improve AI Search Visibility", href: "/b2b-seo-kit/" },
-    ],
-  },
-] as const;
+const item = "flex min-h-11 items-center justify-between gap-1.5 font-medium hover:text-blue-700 aria-[current=page]:text-blue-700";
+const option = "block rounded-lg px-3 py-2.5 hover:bg-blue-50 hover:text-blue-700 aria-[current=page]:text-blue-700";
 
-const resourceGroups: readonly NavGroup[] = [
-  {
-    label: "Start Here",
-    links: [
-      { label: "B2B SEO Kit", href: "/b2b-seo-kit/" },
-      { label: "B2B SEO Audit", href: "/b2b-seo-audit/" },
-      { label: "B2B SEO Strategy", href: "/b2b-seo-strategy/" },
-    ],
-  },
-  {
-    label: "Guides",
-    links: [
-      { label: "Blog", href: "/blog/" },
-      { label: "How to Calculate Cost per Lead", href: "/how-to-calculate-cost-per-lead/" },
-      { label: "Estimate Leads from Website Traffic", href: "/estimate-leads-from-website-traffic/" },
-      { label: "How to Calculate ROAS", href: "/how-to-calculate-roas/" },
-      { label: "What Is CPM", href: "/what-is-cpm/" },
-    ],
-  },
-  {
-    label: "Calculators",
-    links: [
-      { label: "Lead Generation Calculators", href: "/b2b-lead-generation-calculators/" },
-      { label: "Cost per Lead Calculator", href: "/lead-cost-calculator/" },
-      { label: "ROAS Calculator", href: "/roas-calculator/" },
-      { label: "CPM Calculator", href: "/cpm-calculator/" },
-      { label: "Website Visitor to Lead Calculator", href: "/b2b-lead-generation-calculator/" },
-    ],
-  },
-] as const;
+export default function SiteHeader(_props: SiteHeaderProps) {
+  const path = usePathname();
+  // The mobile toggle follows the navigation in DOM order.
+  const root = useRef<HTMLElement>(null);
+  const firstMenu = useRef<HTMLButtonElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const [mobile, setMobile] = useState(false);
+  const [open, setOpen] = useState<number | null>(null);
 
-const dropdowns = [
-  { id: "tools", label: "Tools", groups: toolsGroups },
-  { id: "use-cases", label: "Use Cases", groups: useCaseGroups },
-  { id: "resources", label: "Resources", groups: resourceGroups },
-] as const;
+  function close() {
+    setOpen(null);
+    setMobile(false);
+  }
 
-function DesktopDropdown({
-  id,
-  label,
-  groups,
-  active,
-  openMenu,
-  setOpenMenu,
-}: {
-  id: (typeof dropdowns)[number]["id"];
-  label: string;
-  groups: readonly NavGroup[];
-  active?: SiteHeaderProps["active"];
-  openMenu: string | null;
-  setOpenMenu: (menu: string | null) => void;
-}) {
-  const isOpen = openMenu === id;
+  useEffect(() => {
+    if (mobile) firstMenu.current?.focus({ preventScroll: true });
+  }, [mobile]);
+
+  useEffect(() => {
+    const outside = (e: Event) => {
+      if (!root.current?.contains(e.target as Node)) close();
+    };
+    const desktop = window.matchMedia("(min-width: 64rem)");
+    desktop.addEventListener("change", close);
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("focusin", outside);
+    return () => {
+      desktop.removeEventListener("change", close);
+      document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("focusin", outside);
+    };
+  }, []);
 
   return (
-    <div
-      className="group relative"
-      onMouseEnter={() => setOpenMenu(id)}
-      onMouseLeave={() => setOpenMenu(null)}
-      onFocus={() => setOpenMenu(id)}
-      onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget)) {
-          setOpenMenu(null);
+    <header ref={root} className="sticky top-0 z-50 border-b border-slate-200 bg-white text-sm text-slate-700"
+      onKeyDown={e => {
+        if (e.key !== "Escape") return;
+        if (open !== null) {
+          document.getElementById("menu-trigger-" + open)?.focus();
+          setOpen(null);
+        } else if (mobile) {
+          close();
+          toggle.current?.focus();
         }
-      }}
-    >
-      <button
-        type="button"
-        aria-expanded={isOpen}
-        aria-controls={`desktop-${id}-menu`}
-        onClick={() => setOpenMenu(isOpen ? null : id)}
-        onKeyDown={(event) => {
-          if (event.key === "Escape") {
-            setOpenMenu(null);
-          }
-        }}
-        className={
-          active === id
-            ? "flex items-center gap-1 font-medium text-slate-900"
-            : "flex items-center gap-1 transition-colors hover:text-slate-900"
-        }
-      >
-        {label}
-        <span className="text-[10px] text-slate-400">v</span>
-      </button>
-
-      <div
-        id={`desktop-${id}-menu`}
-        className={`absolute top-full pt-3 ${
-          id === "resources"
-            ? "right-0"
-            : id === "use-cases"
-              ? "left-1/2 -translate-x-1/2"
-              : "left-0"
-        } ${
-          isOpen
-            ? "visible translate-y-0 opacity-100"
-            : "invisible translate-y-1 opacity-0 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100"
-        } transition duration-150`}
-      >
-        <div className="max-h-[76vh] w-[28rem] max-w-[calc(100vw-2rem)] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-3 shadow-xl shadow-slate-200/60">
-          <div className="grid gap-3">
-            {groups.map((group) => (
-              <div key={group.label}>
-                <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400">
-                  {group.label}
-                </p>
-                <div className="grid gap-1">
-                  {group.links.map((link) => (
-                    <a
-                      key={`${group.label}-${link.label}-${link.href}`}
-                      href={link.href}
-                      className="rounded-xl p-3 transition-colors hover:bg-[#F8FAFC] focus:bg-[#F8FAFC] focus:outline-none"
-                    >
-                      <span className="block text-sm font-semibold text-slate-900">
-                        {link.label}
-                      </span>
-                      {link.description ? (
-                        <span className="mt-1 block text-sm leading-relaxed text-slate-500">
-                          {link.description}
-                        </span>
-                      ) : null}
-                    </a>
+      }}>
+      <div className="relative mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
+        <a href="/" className="flex shrink-0 items-center gap-2 text-base font-bold tracking-tight text-slate-900">
+          <img src="/logo-square.webp" alt="B2B" width={32} height={32} className="rounded-xl" />
+          SEO Kit
+        </a>
+        <nav id="site-nav" aria-label="Main" className={(mobile ? "block" : "hidden") +
+          " absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto border-y border-slate-200 bg-white px-5 py-3 shadow-lg lg:static lg:flex lg:max-h-none lg:items-center lg:gap-7 lg:overflow-visible lg:border-0 lg:p-0 lg:shadow-none"}>
+          {menus.map(({name, groups}, i) => (
+            <div key={name} className="relative">
+              <button ref={i === 0 ? firstMenu : undefined} type="button" id={"menu-trigger-" + i} aria-expanded={open === i} aria-controls={"menu-panel-" + i}
+                className={item + " w-full cursor-pointer aria-expanded:text-blue-700"}
+                onClick={() => setOpen(open === i ? null : i)}>
+                {name}
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" className={open === i ? "rotate-180" : ""}>
+                  <path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                </svg>
+              </button>
+              <div id={"menu-panel-" + i} hidden={open !== i}
+                className={"rounded-2xl bg-slate-50 p-2 lg:absolute lg:left-0 lg:top-full lg:border lg:border-slate-200 lg:bg-white lg:shadow-xl lg:shadow-slate-900/10 " + (i === 0 ? "lg:w-[460px]" : "lg:w-60")}>
+                <div className={i === 0 ? "grid gap-3 sm:grid-cols-2" : ""}>
+                  {groups.map(({title, links, more}) => (
+                    <div key={title} className="flex flex-col">
+                      {title && <p className="px-3 pt-3 pb-1 text-xs font-semibold uppercase tracking-wider text-slate-500">{title}</p>}
+                      {links.map(([text, href]) => (
+                        <a key={href} href={href} aria-current={path === href ? "page" : undefined} className={option}>{text}</a>
+                      ))}
+                      {more && <a href={more[1]} className="mt-auto border-t border-slate-200 px-3 py-3 font-semibold text-blue-700 hover:underline">{more[0]} →</a>}
+                    </div>
                   ))}
                 </div>
               </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function MobileDropdown({
-  id,
-  label,
-  groups,
-  activeMobileMenu,
-  setActiveMobileMenu,
-}: {
-  id: (typeof dropdowns)[number]["id"];
-  label: string;
-  groups: readonly NavGroup[];
-  activeMobileMenu: string | null;
-  setActiveMobileMenu: (menu: string | null) => void;
-}) {
-  const isOpen = activeMobileMenu === id;
-
-  return (
-    <div className="grid gap-2">
-      <button
-        type="button"
-        aria-expanded={isOpen}
-        aria-controls={`mobile-${id}-menu`}
-        onClick={() => setActiveMobileMenu(isOpen ? null : id)}
-        className="flex min-h-11 items-center justify-between rounded-2xl border border-slate-200 bg-[#F8FAFC] px-4 py-3 text-left text-sm font-semibold text-slate-900"
-      >
-        {label}
-        <span className="text-xs text-slate-400">{isOpen ? "Close" : "Open"}</span>
-      </button>
-
-      {isOpen ? (
-        <div id={`mobile-${id}-menu`} className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-2">
-          {groups.map((group) => (
-            <div key={group.label}>
-              <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400">
-                {group.label}
-              </p>
-              <div className="grid gap-1">
-                {group.links.map((link) => (
-                  <a
-                    key={`${group.label}-${link.label}-${link.href}`}
-                    href={link.href}
-                    className="rounded-xl px-3 py-3 text-sm transition-colors hover:bg-[#F8FAFC] focus:bg-[#F8FAFC] focus:outline-none"
-                  >
-                    <span className="block font-semibold text-slate-900">{link.label}</span>
-                    {link.description ? (
-                      <span className="mt-1 block leading-relaxed text-slate-500">
-                        {link.description}
-                      </span>
-                    ) : null}
-                  </a>
-                ))}
-              </div>
             </div>
           ))}
-        </div>
-      ) : null}
-    </div>
-  );
-}
-
-export default function SiteHeader({ active }: SiteHeaderProps) {
-  const [openMenu, setOpenMenu] = useState<string | null>(null);
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeMobileMenu, setActiveMobileMenu] = useState<string | null>(null);
-
-  return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-        <Link href="/" className="group flex items-center gap-2">
-          <img
-            src="/logo-square.webp"
-            alt="B2B"
-            width={32}
-            height={32}
-            className="h-8 w-8 rounded-xl object-contain"
-          />
-          <span className="text-[15px] font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-blue-600">
-            SEO Kit
-          </span>
-        </Link>
-
-        <nav className="hidden items-center gap-6 text-sm text-slate-600 xl:flex">
-          {dropdowns.map((dropdown) => (
-            <DesktopDropdown
-              key={dropdown.id}
-              id={dropdown.id}
-              label={dropdown.label}
-              groups={dropdown.groups}
-              active={active}
-              openMenu={openMenu}
-              setOpenMenu={setOpenMenu}
-            />
+          {explore.map(([text, href]) => (
+            <a key={href} className={item} href={href} aria-current={path === href ? "page" : undefined}>{text}</a>
           ))}
-
-          <a href="/b2b-seo-services" className="font-semibold text-blue-700 hover:underline">SEO Services</a>
-          <a className="px-4 py-3 font-medium hover:text-blue-700 xl:p-0" href="/case-studies">Case Studies</a>
-          <a
-            href="/blog/"
-            className={
-              active === "blog"
-                ? "font-medium text-slate-900"
-                : "transition-colors hover:text-slate-900"
-            }
-          >
-            Blog
-          </a>
-          <a
-            href="/about/"
-            className={
-              active === "about"
-                ? "font-medium text-slate-900"
-                : "transition-colors hover:text-slate-900"
-            }
-          >
-            About
-          </a>
         </nav>
-
-        <div className="flex items-center gap-3">
-          <a
-            href="/contact"
-            className="hidden rounded-xl bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 sm:inline-block"
-          >
-            Work with Claire
-          </a>
-
-          <button
-            type="button"
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-menu"
-            onClick={() => setMobileOpen((open) => !open)}
-            className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 xl:hidden"
-          >
-            <span className="sr-only">Open navigation menu</span>
-            <span aria-hidden="true" className="grid gap-1">
-              <span className="block h-0.5 w-4 rounded-full bg-slate-700" />
-              <span className="block h-0.5 w-4 rounded-full bg-slate-700" />
-              <span className="block h-0.5 w-4 rounded-full bg-slate-700" />
-            </span>
+        <div className="flex items-center gap-2">
+          <a href="/contact" className="whitespace-nowrap rounded-xl bg-blue-600 px-3 py-2.5 font-semibold text-white hover:bg-blue-700 sm:px-5">Get in touch</a>
+          <button ref={toggle} type="button" aria-label={mobile ? "Close menu" : "Open menu"} aria-expanded={mobile}
+            aria-controls="site-nav" onClick={() => { setMobile(!mobile); setOpen(null); }}
+            className="grid size-10 place-items-center rounded-lg hover:bg-slate-100 lg:hidden">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
+              <path d={mobile ? "M5 5l14 14M5 19L19 5" : "M3 6h18M3 12h18M3 18h18"} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            </svg>
           </button>
         </div>
       </div>
-
-      {mobileOpen ? (
-        <div id="mobile-menu" className="max-h-[calc(100vh-65px)] overflow-y-auto border-t border-slate-200 bg-white px-4 py-4 xl:hidden">
-          <div className="mx-auto grid max-w-6xl gap-3">
-            {dropdowns.map((dropdown) => (
-              <MobileDropdown
-                key={dropdown.id}
-                id={dropdown.id}
-                label={dropdown.label}
-                groups={dropdown.groups}
-                activeMobileMenu={activeMobileMenu}
-                setActiveMobileMenu={setActiveMobileMenu}
-              />
-            ))}
-
-            <a href="/b2b-seo-services" className="px-4 py-3 text-sm font-semibold text-blue-700">SEO Services</a>
-          <a className="px-4 py-3 font-medium hover:text-blue-700 xl:p-0" href="/case-studies">Case Studies</a>
-            <a
-              href="/blog/"
-              className={
-                active === "blog"
-                  ? "rounded-2xl bg-[#F8FAFC] px-4 py-3 text-sm font-semibold text-slate-900"
-                  : "rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-[#F8FAFC]"
-              }
-            >
-              Blog
-            </a>
-            <a
-              href="/about/"
-              className={
-                active === "about"
-                  ? "rounded-2xl bg-[#F8FAFC] px-4 py-3 text-sm font-semibold text-slate-900"
-                  : "rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-[#F8FAFC]"
-              }
-            >
-              About
-            </a>
-            <a
-              href="/contact"
-              className="rounded-2xl bg-blue-600 px-4 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-blue-700"
-            >
-              Work with Claire
-            </a>
-          </div>
-        </div>
-      ) : null}
     </header>
   );
 }
